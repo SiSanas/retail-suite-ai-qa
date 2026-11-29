@@ -1,4 +1,4 @@
-﻿# Retail Suite nightly QA - 2026-11-28 02:46
+﻿# Retail Suite nightly QA - 2026-11-29 01:01
 
 | Suite | Total | Passed | Failed | Blocked | Skipped | Result |
 |---|---|---|---|---|---|---|
@@ -6,14 +6,16 @@
 | regression | 17 | 16 | 1 | 0 | 0 | **FAIL** |
 
 ## Failures
-- **REG-ART-08** Advanced search filter Is on campaign = Yes: FAIL ENVIRONMENT - 238 Banan listed because it is on active local campaign 2026475 "test 66565" (11/17/26-11/30/26); same on retry; 55/71/259 present
+- **REG-ART-08** Advanced search filter Is on campaign = Yes: FAIL ENVIRONMENT - 238 Banan listed because it is on active local campaign 2026475 "test 66565" (ends 11/30/26); same on retry; 55/71/259 present
 
-Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/46093581008
+Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/46203323228
 
 ## History (last 30 runs)
 
 | Date | Suite | Total | Passed | Failed | Blocked | Verdict | Report |
 |---|---|---|---|---|---|---|---|
+| 2026-11-29T01:01:35 | regression | 17 | 16 | 1 | 0 | FAIL | [report](regression-20261129-0101/report.md) |
+| 2026-11-29T01:01:35 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261129-0047/report.md) |
 | 2026-11-28T02:46:35 | regression | 17 | 16 | 1 | 0 | FAIL | [report](regression-20261128-0237/report.md) |
 | 2026-11-28T02:46:35 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261128-0231/report.md) |
 | 2026-11-27T03:01:24 | regression | 17 | 16 | 1 | 0 | FAIL | [report](regression-20261127-0253/report.md) |
@@ -42,5 +44,3 @@ Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/46093581008
 | 2026-11-17T13:03:21 | smoke | 0 | 0 | 0 | 0 | NO-REPORT | - |
 | 2026-11-17T13:00:03 | regression | 0 | 0 | 0 | 0 | NO-REPORT | - |
 | 2026-11-17T13:00:03 | smoke | 0 | 0 | 0 | 0 | NO-REPORT | - |
-| 2026-11-16T10:22:43 | regression | 0 | 0 | 0 | 0 | NO-REPORT | - |
-| 2026-11-16T10:22:43 | smoke | 0 | 0 | 0 | 0 | NO-REPORT | - |

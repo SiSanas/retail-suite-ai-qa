@@ -1,4 +1,4 @@
-﻿# Retail Suite nightly QA - 2026-11-30 01:46
+﻿# Retail Suite nightly QA - 2026-12-01 09:48
 
 | Suite | Total | Passed | Failed | Blocked | Skipped | Result |
 |---|---|---|---|---|---|---|
@@ -6,14 +6,16 @@
 | regression | 17 | 16 | 1 | 0 | 0 | **FAIL** |
 
 ## Failures
-- **REG-ART-08** Advanced search filter Is on campaign = Yes: FAIL ENVIRONMENT - 238 Banan listed (27 rows) because it is on active local campaign 2026475 'test 66565' (ends 11/30/26); same on retry; 55/71/259 present
+- **REG-ART-07** Advanced search applies a filter entered after Reset: FAIL PRODUCT-BUG - Steps 1-2 passed. Step 3: after Reset Article Name=Banan was ignored and 3362 unfiltered rows returned (first 240 Oxfile); same on retry after reload (known Reset bug)
 
-Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/46329473741
+Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/46608656036
 
 ## History (last 30 runs)
 
 | Date | Suite | Total | Passed | Failed | Blocked | Verdict | Report |
 |---|---|---|---|---|---|---|---|
+| 2026-12-01T09:48:03 | regression | 17 | 16 | 1 | 0 | FAIL | [report](regression-20261201-0940/report.md) |
+| 2026-12-01T09:48:03 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261201-0936/report.md) |
 | 2026-11-30T01:46:51 | regression | 17 | 16 | 1 | 0 | FAIL | [report](regression-20261130-0146/report.md) |
 | 2026-11-30T01:46:51 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261130-0135/report.md) |
 | 2026-11-29T01:01:35 | regression | 17 | 16 | 1 | 0 | FAIL | [report](regression-20261129-0101/report.md) |
@@ -42,5 +44,3 @@ Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/46329473741
 | 2026-11-17T13:38:12 | regression | 17 | 15 | 2 | 0 | FAIL | [report](regression-20261117-1325/report.md) |
 | 2026-11-17T13:38:12 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261117-1321/report.md) |
 | 2026-11-17T13:18:24 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261117-1313/report.md) |
-| 2026-11-17T13:03:21 | regression | 0 | 0 | 0 | 0 | NO-REPORT | - |
-| 2026-11-17T13:03:21 | smoke | 0 | 0 | 0 | 0 | NO-REPORT | - |

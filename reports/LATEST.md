@@ -1,4 +1,4 @@
-﻿# Retail Suite nightly QA - 2026-12-06 01:35
+﻿# Retail Suite nightly QA - 2026-12-07 01:38
 
 | Suite | Total | Passed | Failed | Blocked | Skipped | Result |
 |---|---|---|---|---|---|---|
@@ -6,14 +6,16 @@
 | regression | 17 | 16 | 1 | 0 | 0 | **FAIL** |
 
 ## Failures
-- **REG-ART-07** Advanced search applies a filter entered after Reset: FAIL PRODUCT-BUG - Steps 1-2 passed. Step 3: after Reset Article Name=Banan was ignored and 3299 unfiltered rows returned; same on retry after reload (3309 rows) (known Reset bug)
+- **REG-ART-07** Advanced search applies a filter entered after Reset: FAIL PRODUCT-BUG - Steps 1-2 passed. Step 3: after Reset Article Name=Banan was ignored and the unfiltered assortment was listed (240 242 244...); same on retry after 3 s wait (known Reset bug)
 
-Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/47587149507
+Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/47722367895
 
 ## History (last 30 runs)
 
 | Date | Suite | Total | Passed | Failed | Blocked | Verdict | Report |
 |---|---|---|---|---|---|---|---|
+| 2026-12-07T01:38:46 | regression | 17 | 16 | 1 | 0 | FAIL | [report](regression-20261207-0138/report.md) |
+| 2026-12-07T01:38:46 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261207-0125/report.md) |
 | 2026-12-06T01:35:45 | regression | 17 | 16 | 1 | 0 | FAIL | [report](regression-20261206-0125/report.md) |
 | 2026-12-06T01:35:45 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261206-0025/report.md) |
 | 2026-12-05T02:20:19 | regression | 17 | 16 | 1 | 0 | FAIL | [report](regression-20261205-0209/report.md) |
@@ -42,5 +44,3 @@ Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/47587149507
 | 2026-11-23T00:55:41 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261123-0045/report.md) |
 | 2026-11-22T00:43:09 | regression | 17 | 15 | 2 | 0 | FAIL | [report](regression-20261122-0032/report.md) |
 | 2026-11-22T00:43:09 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261122-0028/report.md) |
-| 2026-11-21T01:17:06 | regression | 17 | 15 | 2 | 0 | FAIL | [report](regression-20261121-0106/report.md) |
-| 2026-11-21T01:17:06 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261121-0102/report.md) |

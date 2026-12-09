@@ -1,19 +1,38 @@
-﻿# Retail Suite nightly QA - 2026-12-08 07:22
+﻿# Retail Suite nightly QA - 2026-12-09 04:49
 
 | Suite | Total | Passed | Failed | Blocked | Skipped | Result |
 |---|---|---|---|---|---|---|
-| smoke | 5 | 5 | 0 | 0 | 0 | PASS |
-| regression | 17 | 16 | 1 | 0 | 0 | **FAIL** |
+| smoke | - | - | - | - | - | NO REPORT |
+| regression | 17 | 0 | 0 | 17 | 0 | **FAIL** |
 
 ## Failures
-- **REG-ART-07** Advanced search applies a filter entered after Reset: FAIL PRODUCT-BUG - Steps 1-2 passed. Step 3: after Reset Article Name=Banan was ignored and the unfiltered assortment was listed (3348 rows; 240 244 245...); reproduced on a faithful retry (3338 rows; fresh page 5 s wait). Known Reset bug. Workaround: closing and reopening the modal after Reset makes the filter work (8 rows)
+- **smoke**: Claude did not produce results.csv. Check the log in the run artifacts.
+- **REG-ART-01** Quick search by name returns partial name matches: BLOCKED ENVIRONMENT - Playwright MCP server failed to connect (CONNECTION_CLOSED); test not executed
+- **REG-ART-02** Quick search by GTIN returns the article: BLOCKED ENVIRONMENT - Playwright MCP server failed to connect (CONNECTION_CLOSED); test not executed
+- **REG-ART-03** Quick search with no match shows an empty-state message: BLOCKED ENVIRONMENT - Playwright MCP server failed to connect (CONNECTION_CLOSED); test not executed
+- **REG-ART-04** Sort the article list by name ascending and descending: BLOCKED ENVIRONMENT - Playwright MCP server failed to connect (CONNECTION_CLOSED); test not executed
+- **REG-ART-05** Article details modal shows read-only basic and store info: BLOCKED ENVIRONMENT - Playwright MCP server failed to connect (CONNECTION_CLOSED); test not executed
+- **REG-ART-06** Advanced search filter by Article type = Deposit: BLOCKED ENVIRONMENT - Playwright MCP server failed to connect (CONNECTION_CLOSED); test not executed
+- **REG-ART-07** Advanced search applies a filter entered after Reset: BLOCKED ENVIRONMENT - Playwright MCP server failed to connect (CONNECTION_CLOSED); test not executed
+- **REG-ART-08** Advanced search filter Is on campaign = Yes: BLOCKED ENVIRONMENT - Playwright MCP server failed to connect (CONNECTION_CLOSED); test not executed
+- **REG-ASD-01** Items with content switch shows or hides empty categories: BLOCKED ENVIRONMENT - Playwright MCP server failed to connect (CONNECTION_CLOSED); test not executed
+- **REG-ASD-02** Current Future and Historical tabs show their content: BLOCKED ENVIRONMENT - Playwright MCP server failed to connect (CONNECTION_CLOSED); test not executed
+- **REG-CMP-01** Search campaigns by name ID and with no match: BLOCKED ENVIRONMENT - Playwright MCP server failed to connect (CONNECTION_CLOSED); test not executed
+- **REG-CMP-02** Campaign status filter includes Expired campaigns: BLOCKED ENVIRONMENT - Playwright MCP server failed to connect (CONNECTION_CLOSED); test not executed
+- **REG-CMP-03** Open campaign details and filter its articles: BLOCKED ENVIRONMENT - Playwright MCP server failed to connect (CONNECTION_CLOSED); test not executed
+- **REG-CMP-04** Campaign overview tabs load: BLOCKED ENVIRONMENT - Playwright MCP server failed to connect (CONNECTION_CLOSED); test not executed
+- **REG-HIE-01** Search hierarchies by ID and with no match: BLOCKED ENVIRONMENT - Playwright MCP server failed to connect (CONNECTION_CLOSED); test not executed
+- **REG-HIE-02** Expand and collapse a hierarchy node: BLOCKED ENVIRONMENT - Playwright MCP server failed to connect (CONNECTION_CLOSED); test not executed
+- **REG-HIE-03** Open hierarchy details and switch to Detail view: BLOCKED ENVIRONMENT - Playwright MCP server failed to connect (CONNECTION_CLOSED); test not executed
 
-Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/47999922600
+Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/48223825542
 
 ## History (last 30 runs)
 
 | Date | Suite | Total | Passed | Failed | Blocked | Verdict | Report |
 |---|---|---|---|---|---|---|---|
+| 2026-12-09T04:49:56 | regression | 17 | 0 | 0 | 17 | FAIL | [report](regression-20261209-0449/report.md) |
+| 2026-12-09T04:49:56 | smoke | 0 | 0 | 0 | 0 | NO-REPORT | - |
 | 2026-12-08T07:22:28 | regression | 17 | 16 | 1 | 0 | FAIL | [report](regression-20261208-0722/report.md) |
 | 2026-12-08T07:22:28 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261208-0712/report.md) |
 | 2026-12-07T01:38:46 | regression | 17 | 16 | 1 | 0 | FAIL | [report](regression-20261207-0138/report.md) |
@@ -42,5 +61,3 @@ Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/47999922600
 | 2026-11-25T03:51:13 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261125-0337/report.md) |
 | 2026-11-24T05:11:00 | regression | 17 | 15 | 2 | 0 | FAIL | [report](regression-20261124-0502/report.md) |
 | 2026-11-24T05:11:00 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261124-0458/report.md) |
-| 2026-11-23T00:55:41 | regression | 17 | 15 | 2 | 0 | FAIL | [report](regression-20261123-0055/report.md) |
-| 2026-11-23T00:55:41 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261123-0045/report.md) |

@@ -1,0 +1,18 @@
+id,title,module,priority,status,classification,duration_s,notes
+REG-ART-01,Quick search by name returns partial name matches,Articles,P1,PASS,,25,8 rows all containing banan; 238 Banan present
+REG-ART-02,Quick search by GTIN returns the article,Articles,P1,PASS,,20,One row 238 Banan; Barcode and Primary GTIN 2317401100009 shown
+REG-ART-03,Quick search with no match shows an empty-state message,Articles,P2,PASS,,10,"No articles found" shown with no rows
+REG-ART-04,Sort the article list by name ascending and descending,Articles,P2,PASS,,60,A-Z then reversed order verified (8 rows); needed mouse moved off open menu before header click
+REG-ART-05,Article details modal shows read-only basic and store info,Articles,P2,PASS,,40,Modal values and disabled checkboxes as expected; closed with ×
+REG-ART-06,Advanced search filter by Article type = Deposit,Articles,P1,PASS,,45,11 rows incl. 301 DepositArt1; 301 and 6 Pant 1 kr show type Deposit
+REG-ART-07,Advanced search applies a filter entered after Reset,Articles,P1,FAIL,PRODUCT-BUG,120,"Steps 1-2 passed. Step 3: after Reset Article Name=Banan was ignored and the unfiltered assortment was listed (3311 rows first row 10087 Recipe Article Test 2); same on retry after 3 s wait and fresh page (3350 rows first row 237 Mellanmjölk). Known Reset bug; artifacts/REG-ART-07-step3.png"
+REG-ART-08,Advanced search filter Is on campaign = Yes,Articles,P2,PASS,,30,55 DOMESTOS / 71 Test8 / 259 Vilka doningar listed; 238 absent; 31 rows
+REG-ASD-01,Items with content switch shows or hides empty categories,Articles,P3,PASS,,30,Switch ON shows only Labels to print (29); OFF adds 7 zero categories; back ON hides again
+REG-ASD-02,Current Future and Historical tabs show their content,Articles,P2,PASS,,30,tab=futureChanges and tab=historicChanges URLs; Historical shows "No historic batches are available" and "No batch is selected"
+REG-CMP-01,Search campaigns by name ID and with no match,Articles,P1,PASS,,40,Single row 2014233 for name and ID; "No campaigns found" for no match
+REG-CMP-02,Campaign status filter includes Expired campaigns,Articles,P2,PASS,,60,Dialog defaults as expected; Expired rows incl. 181 and Active 2014233 listed; filter restored to Active only (4 Active rows)
+REG-CMP-03,Open campaign details and filter its articles,Articles,P1,PASS,,40,Details correct; articles 55/71/259; Filter DOMESTOS leaves 55; cleared shows all three; Discount combinations section present
+REG-CMP-04,Campaign overview tabs load,Articles,P2,PASS,,40,All three tabs show expected columns; Top 5 tabs have 3 rows each
+REG-HIE-01,Search hierarchies by ID and with no match,Articles,P2,PASS,,25,3450 shows 6 > 378 > 3450 path; no-match gives empty tree
+REG-HIE-02,Expand and collapse a hierarchy node,Articles,P3,PASS,,40,Children 10022 and 1026 shown then hidden
+REG-HIE-03,Open hierarchy details and switch to Detail view,Articles,P2,PASS,,60,Details match; Detail view split shows both panels Empty; fills for 3450; List View restored

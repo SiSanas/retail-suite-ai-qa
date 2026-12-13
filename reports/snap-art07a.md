@@ -1,0 +1,271 @@
+- generic [ref=f4e1]:
+  - generic [ref=f4e2]:
+    - generic:
+      - generic: 
+      - generic:
+        - banner [ref=f4e55]:
+          - img "Extenda Logo" [ref=f4e57]
+          - navigation [ref=f4e58]:
+            - list [ref=f4e59]:
+              - listitem [ref=f4e60] [cursor=pointer]:
+                - link "Home" [ref=f4e61]:
+                  - /url: "#/dashboards"
+              - listitem [ref=f4e62] [cursor=pointer]:
+                - link "Articles" [ref=f4e63]:
+                  - /url: "#/articles/article"
+              - listitem [ref=f4e64] [cursor=pointer]:
+                - link "Inventory" [ref=f4e65]:
+                  - /url: "#/stockcorrection/edit"
+              - listitem [ref=f4e66] [cursor=pointer]:
+                - link "Replenishment" [ref=f4e67]:
+                  - /url: "#/ordering/list"
+              - listitem [ref=f4e68] [cursor=pointer]:
+                - link "Customers" [ref=f4e69]:
+                  - /url: "#/customers/customer/list"
+              - listitem [ref=f4e70] [cursor=pointer]:
+                - link "Sales" [ref=f4e71]:
+                  - /url: "#/receipts/list"
+              - listitem [ref=f4e72] [cursor=pointer]:
+                - link "Reconciliations" [ref=f4e73]:
+                  - /url: "#/reconciliations/user/list"
+              - listitem [ref=f4e74] [cursor=pointer]:
+                - link "Cash management" [ref=f4e75]:
+                  - /url: "#/cash/summary"
+              - listitem [ref=f4e76] [cursor=pointer]:
+                - link "Pick & Collect" [ref=f4e77]:
+                  - /url: "#/pickAndCollect/overview"
+              - button "" [ref=f4e78] [cursor=pointer]
+            - generic [ref=f4e81]:
+              - text: 
+              - generic [ref=f4e82]: 
+              - generic [ref=f4e85] [cursor=pointer]:
+                - generic [ref=f4e86]: LIVS
+                - generic [ref=f4e87]: auenM MdmgG
+              - text: 
+        - navigation [ref=f4e89]:
+          - list [ref=f4e90]:
+            - listitem [ref=f4e91]: Articles
+            - listitem [ref=f4e92]: /
+            - listitem [ref=f4e93]: Articles
+          - list
+    - generic [ref=f4e4217]:
+      - generic [ref=f4e4221]:
+        - form [ref=f4e4224]:
+          - generic [ref=f4e4225]:
+            - generic [ref=f4e4226]:
+              - textbox "Id, Name, GTIN..." [ref=f4e4227]
+              - button "" [ref=f4e4228] [cursor=pointer]
+              - button "Search" [ref=f4e4230] [cursor=pointer]
+            - generic [ref=f4e4231]: Advanced search
+            - generic [ref=f4e4233]: Reset form
+            - generic [ref=f4e4235]:
+              - generic [ref=f4e4237]:
+                - button "" [ref=f4e4238] [cursor=pointer]
+                - text: 
+              - text: 
+        - generic [ref=f4e4240]:
+          - generic [ref=f4e4241]:
+            - generic [ref=f4e4242]:   Article ID
+            - generic [ref=f4e4243]:   Article name
+          - generic: 
+      - generic [ref=f4e4247]:
+        - heading [level=5]
+        - button "" [ref=f4e4249] [cursor=pointer]
+  - generic [ref=f4e4253]:
+    - generic [ref=f4e4254]:
+      - button [aria-hidden] [ref=f4e4255] [cursor=pointer]: ×
+      - heading "Advanced search" [level=4] [ref=f4e4256]
+    - form [ref=f4e4260]:
+      - generic [ref=f4e4261]:
+        - generic [ref=f4e4262]:
+          - textbox "Id, Name, GTIN..." [active] [ref=f4e4263]
+          - button "" [ref=f4e4264] [cursor=pointer]
+        - generic [ref=f4e4266]: Reset form
+        - generic:   
+      - generic [ref=f4e4269]:
+        - generic [ref=f4e4270]:
+          - generic [ref=f4e4271]:
+            - generic [ref=f4e4273]:
+              - generic [ref=f4e4274]: Article Id
+              - textbox [ref=f4e4276]
+            - generic [ref=f4e4278]:
+              - generic [ref=f4e4279]: Article Name
+              - textbox "Please search with only one article name" [ref=f4e4281]
+            - generic [ref=f4e4283]:
+              - generic [ref=f4e4284]: Article hierarchy
+              - generic [ref=f4e4288]:
+                - textbox [ref=f4e4289]
+                - button "" [ref=f4e4290] [cursor=pointer]
+                - button "" [ref=f4e4293] [cursor=pointer]
+            - generic [ref=f4e4296]:
+              - generic [ref=f4e4297]: Article type
+              - combobox [ref=f4e4299]:
+                - option [selected]
+                - option "Normal"
+                - option "Subscription"
+                - option "Service"
+                - option "Open PLU"
+                - option "Deposit"
+                - option "Deposit reverse vending"
+                - option "Deposit manual"
+                - option "Negative sale"
+                - option "Negative sale, PLU article"
+                - option "Bundle"
+                - option "Model"
+                - option "Digital"
+                - option "Fee"
+                - option "Recipe"
+                - option "Medical prescription"
+                - option "Medical bag (RxBag)"
+                - option "GovProcessingFee"
+                - option "Menu"
+                - option "Fuel"
+                - option "Wholesale"
+            - generic [ref=f4e4301]:
+              - generic [ref=f4e4302]: Status
+              - generic [ref=f4e4306]:
+                - textbox [ref=f4e4307]: Created, Active
+                - button "" [ref=f4e4308] [cursor=pointer]
+                - button "" [ref=f4e4311] [cursor=pointer]
+            - generic [ref=f4e4314]:
+              - generic [ref=f4e4315]: GTINs
+              - textbox [ref=f4e4317]
+            - generic [ref=f4e4319]:
+              - generic [ref=f4e4320]: Supplier
+              - group [ref=f4e4322]:
+                - generic [ref=f4e4325]:
+                  - textbox [ref=f4e4326]
+                  - button "" [ref=f4e4327] [cursor=pointer]
+                  - button "" [ref=f4e4330] [cursor=pointer]
+            - generic [ref=f4e4333]:
+              - generic [ref=f4e4334]: Ordering alternatives
+              - textbox [ref=f4e4336]
+            - generic [ref=f4e4338]:
+              - generic [ref=f4e4339]: Order generator
+              - generic [ref=f4e4343]:
+                - textbox [ref=f4e4344]
+                - button "" [ref=f4e4345] [cursor=pointer]
+                - button "" [ref=f4e4348] [cursor=pointer]
+            - generic [ref=f4e4351]:
+              - generic [ref=f4e4352]: Extended article information
+              - group [ref=f4e4356]:
+                - button "Select" [ref=f4e4357] [cursor=pointer]
+          - generic [ref=f4e4358]:
+            - generic [ref=f4e4360]:
+              - generic [ref=f4e4361]: Article receipt text
+              - textbox [ref=f4e4363]
+            - generic [ref=f4e4365]:
+              - generic [ref=f4e4366]: Assortment comment
+              - textbox [ref=f4e4368]
+            - generic [ref=f4e4370]:
+              - generic [ref=f4e4371]: Assortment status
+              - generic [ref=f4e4375]:
+                - textbox [ref=f4e4376]
+                - button "" [ref=f4e4377] [cursor=pointer]
+                - button "" [ref=f4e4380] [cursor=pointer]
+            - generic [ref=f4e4383]:
+              - generic [ref=f4e4384]: Has stock
+              - combobox [ref=f4e4386]:
+                - option [selected]
+                - option "Yes"
+                - option "No"
+            - generic [ref=f4e4388]:
+              - generic [ref=f4e4389]: Has stock movements
+              - combobox [ref=f4e4391]:
+                - option [selected]
+                - option "Yes"
+                - option "No"
+            - generic [ref=f4e4393]:
+              - generic [ref=f4e4394]: Manufacturer
+              - group [ref=f4e4396]:
+                - generic [ref=f4e4399]:
+                  - textbox [ref=f4e4400]
+                  - button "" [ref=f4e4401] [cursor=pointer]
+                  - button "" [ref=f4e4404] [cursor=pointer]
+            - generic [ref=f4e4407]:
+              - generic [ref=f4e4408]: Brand
+              - generic [ref=f4e4412]:
+                - textbox [ref=f4e4413]
+                - button "" [ref=f4e4414] [cursor=pointer]
+                - button "" [ref=f4e4417] [cursor=pointer]
+            - generic [ref=f4e4420]:
+              - generic [ref=f4e4421]: Gross margin
+              - generic [ref=f4e4422]:
+                - generic [ref=f4e4424]:
+                  - textbox "From value" [ref=f4e4425]
+                  - generic [ref=f4e4426]: "%"
+                - generic [ref=f4e4428]:
+                  - textbox "To value" [ref=f4e4429]
+                  - generic [ref=f4e4430]: "%"
+            - generic [ref=f4e4432]:
+              - generic [ref=f4e4433]: Planogram
+              - generic [ref=f4e4437]:
+                - textbox [ref=f4e4438]
+                - button "" [ref=f4e4439] [cursor=pointer]
+                - button "" [ref=f4e4442] [cursor=pointer]
+          - generic [ref=f4e4444]:
+            - generic [ref=f4e4446]:
+              - generic [ref=f4e4447]: Is assortment locally defined
+              - combobox [ref=f4e4449]:
+                - option [selected]
+                - option "Yes"
+                - option "No"
+            - generic [ref=f4e4451]:
+              - generic [ref=f4e4452]: Is scale article
+              - combobox [ref=f4e4454]:
+                - option [selected]
+                - option "Yes"
+                - option "No"
+            - generic [ref=f4e4456]:
+              - generic [ref=f4e4457]: Has content declarations
+              - combobox [ref=f4e4459]:
+                - option [selected]
+                - option "Yes"
+                - option "No"
+            - generic [ref=f4e4461]:
+              - generic [ref=f4e4462]: Has sales location prices
+              - combobox [ref=f4e4464]:
+                - option [selected]
+                - option "Yes"
+                - option "No"
+            - generic [ref=f4e4466]:
+              - generic [ref=f4e4467]: Is on campaign
+              - combobox [ref=f4e4469]:
+                - option [selected]
+                - option "Yes"
+                - option "No"
+            - generic [ref=f4e4471]:
+              - generic [ref=f4e4472]: Has locally defined active sales price
+              - combobox [ref=f4e4474]:
+                - option [selected]
+                - option "Yes"
+                - option "No"
+            - generic [ref=f4e4476]:
+              - generic [ref=f4e4477]: Has locally defined future sales price
+              - combobox [ref=f4e4479]:
+                - option [selected]
+                - option "Yes"
+                - option "No"
+            - generic [ref=f4e4481]:
+              - generic [ref=f4e4482]: Has locally defined active promotion price
+              - combobox [ref=f4e4484]:
+                - option [selected]
+                - option "Yes"
+                - option "No"
+            - generic [ref=f4e4486]:
+              - generic [ref=f4e4487]: Has locally defined active purchase price
+              - combobox [ref=f4e4489]:
+                - option [selected]
+                - option "Yes"
+                - option "No"
+            - generic [ref=f4e4491]:
+              - generic [ref=f4e4492]: Has locally defined active campaign purchase price
+              - combobox [ref=f4e4494]:
+                - option [selected]
+                - option "Yes"
+                - option "No"
+        - generic [ref=f4e4495]:
+          - button "Reset" [ref=f4e4496] [cursor=pointer]
+          - button "Export to Excel" [ref=f4e4498] [cursor=pointer]
+          - button "Save as selection" [ref=f4e4500] [cursor=pointer]
+          - button "Search" [ref=f4e4501] [cursor=pointer]

@@ -1,0 +1,388 @@
+- generic [ref=f4e1]:
+  - generic [ref=f4e2]:
+    - generic:
+      - generic: 
+      - generic:
+        - banner [ref=f4e55]:
+          - img "Extenda Logo" [ref=f4e57]
+          - navigation [ref=f4e58]:
+            - list [ref=f4e59]:
+              - listitem [ref=f4e60] [cursor=pointer]:
+                - link "Home" [ref=f4e61]:
+                  - /url: "#/dashboards"
+              - listitem [ref=f4e62] [cursor=pointer]:
+                - link "Articles" [ref=f4e63]:
+                  - /url: "#/articles/article"
+              - listitem [ref=f4e64] [cursor=pointer]:
+                - link "Inventory" [ref=f4e65]:
+                  - /url: "#/stockcorrection/edit"
+              - listitem [ref=f4e66] [cursor=pointer]:
+                - link "Replenishment" [ref=f4e67]:
+                  - /url: "#/ordering/list"
+              - listitem [ref=f4e68] [cursor=pointer]:
+                - link "Customers" [ref=f4e69]:
+                  - /url: "#/customers/customer/list"
+              - listitem [ref=f4e70] [cursor=pointer]:
+                - link "Sales" [ref=f4e71]:
+                  - /url: "#/receipts/list"
+              - listitem [ref=f4e72] [cursor=pointer]:
+                - link "Reconciliations" [ref=f4e73]:
+                  - /url: "#/reconciliations/user/list"
+              - listitem [ref=f4e74] [cursor=pointer]:
+                - link "Cash management" [ref=f4e75]:
+                  - /url: "#/cash/summary"
+              - listitem [ref=f4e76] [cursor=pointer]:
+                - link "Pick & Collect" [ref=f4e77]:
+                  - /url: "#/pickAndCollect/overview"
+              - button "" [ref=f4e78] [cursor=pointer]
+            - generic [ref=f4e81]:
+              - text: 
+              - generic [ref=f4e82]: 
+              - generic [ref=f4e85] [cursor=pointer]:
+                - generic [ref=f4e86]: LIVS
+                - generic [ref=f4e87]: auenM MdmgG
+              - text: 
+        - navigation [ref=f4e89]:
+          - list [ref=f4e90]:
+            - listitem [ref=f4e91]: Articles
+            - listitem [ref=f4e92]: /
+            - listitem [ref=f4e93]: Articles
+          - list
+    - generic [ref=f4e1876]:
+      - generic [ref=f4e1880]:
+        - form [ref=f4e1883]:
+          - generic [ref=f4e1884]:
+            - generic [ref=f4e1885]:
+              - textbox "Id, Name, GTIN..." [active] [ref=f4e1886]: Banan
+              - button "" [ref=f4e1887] [cursor=pointer]
+              - button "Search" [ref=f4e1889] [cursor=pointer]
+            - generic [ref=f4e1890]: Advanced search
+            - generic [ref=f4e1892]: Reset form
+            - generic [ref=f4e1894]:
+              - generic [ref=f4e1896]:
+                - button "" [ref=f4e1897] [cursor=pointer]
+                - text: 
+              - text: 
+        - generic [ref=f4e1899]:
+          - generic [ref=f4e1900]:
+            - generic [ref=f4e1901]:   Article ID
+            - generic [ref=f4e1902] [cursor=pointer]:
+              - generic [ref=f4e1903]: 
+              - text:  Article name
+          - generic [ref=f4e1905]:
+            - button "238 Banan" [ref=f4e1906] [cursor=pointer]:
+              - generic [ref=f4e1907]: "238"
+              - generic [ref=f4e1908]: Banan
+            - button "10520 Banana" [ref=f4e1909] [cursor=pointer]:
+              - generic [ref=f4e1910]: "10520"
+              - generic [ref=f4e1911]: Banana
+            - button "54 Banana" [ref=f4e1912] [cursor=pointer]:
+              - generic [ref=f4e1913]: "54"
+              - generic [ref=f4e1914]: Banana
+            - button "10513 Banana Ice Cream" [ref=f4e1915] [cursor=pointer]:
+              - generic [ref=f4e1934]: "10513"
+              - generic [ref=f4e1935]: Banana Ice Cream
+            - button "9000331972442 CHOKLAD BANANER" [ref=f4e1936] [cursor=pointer]:
+              - generic [ref=f4e1937]: "9000331972442"
+              - generic [ref=f4e1938]: CHOKLAD BANANER
+            - button "9000332812655 CHOKLAD BANANER" [ref=f4e1939] [cursor=pointer]:
+              - generic [ref=f4e1940]: "9000332812655"
+              - generic [ref=f4e1941]: CHOKLAD BANANER
+            - button "40272320 MJÖLKDRYCK BANAN" [ref=f4e1942] [cursor=pointer]:
+              - generic [ref=f4e1943]: "40272320"
+              - generic [ref=f4e1944]: MJÖLKDRYCK BANAN
+            - button "6410220003707 YOGH BLÅBÄR/BANAN" [ref=f4e1945] [cursor=pointer]:
+              - generic [ref=f4e1946]: "6410220003707"
+              - generic [ref=f4e1947]: YOGH BLÅBÄR/BANAN
+            - text: 
+      - generic [ref=f4e1949]:
+        - generic [ref=f4e1951]:
+          - heading "Complete article details" [level=5] [ref=f4e1952]
+          - button "" [ref=f4e1954] [cursor=pointer]
+        - generic [ref=f4e1958]:
+          - generic: 
+          - generic [ref=f4e1963]:
+            - generic [ref=f4e1964]:
+              - generic [ref=f4e1970]:
+                - generic [ref=f4e1971]:
+                  - heading "Basic info" [level=5] [ref=f4e1972]
+                  - generic [ref=f4e1973]:
+                    - button "Edit" [ref=f4e1974] [cursor=pointer]
+                    - button "Details" [ref=f4e1975] [cursor=pointer]
+                    - button "" [ref=f4e1976] [cursor=pointer]
+                - generic [ref=f4e1980]:
+                  - generic [ref=f4e1983]:
+                    - generic [ref=f4e1987]:
+                      - generic [ref=f4e1988]: Article ID
+                      - generic [ref=f4e1990]: "238"
+                    - generic [ref=f4e1992]:
+                      - generic [ref=f4e1993]: Name
+                      - generic [ref=f4e1995]: Banan
+                    - generic [ref=f4e1997]:
+                      - generic [ref=f4e1998]: Article type
+                      - generic [ref=f4e2000]: Normal
+                    - generic [ref=f4e2002]:
+                      - generic [ref=f4e2003]: Article hierarchy
+                      - generic [ref=f4e2005]: FRUKT,GRÖNT > FRUKT > CITRUS
+                    - generic [ref=f4e2007]:
+                      - generic [ref=f4e2008]: Barcode
+                      - generic [ref=f4e2010]: "2317401100009"
+                    - generic [ref=f4e2012]:
+                      - generic [ref=f4e2013]: Barcode status
+                      - generic [ref=f4e2015]: Active
+                    - generic [ref=f4e2017]:
+                      - generic [ref=f4e2018]: Supplier
+                      - generic [ref=f4e2020]: ABBA SEAFOOD AB (DIREKT)
+                    - generic [ref=f4e2022]:
+                      - generic [ref=f4e2023]: Supplier type
+                      - generic [ref=f4e2025]: Supplier
+                    - generic [ref=f4e2027]:
+                      - generic [ref=f4e2028]: Ordering alt. ID
+                      - generic [ref=f4e2030]: "238"
+                    - generic [ref=f4e2032]:
+                      - generic [ref=f4e2033]: Receipt text
+                      - generic [ref=f4e2035]: Banan
+                    - generic [ref=f4e2037]:
+                      - generic [ref=f4e2038]: Label text 2
+                      - generic [ref=f4e2040]: label 2 mass update change
+                    - generic [ref=f4e2042]:
+                      - generic [ref=f4e2043]: Label text 3
+                      - generic [ref=f4e2045]: test123
+                  - generic [ref=f4e2046]:
+                    - generic [ref=f4e2047]: Active sales price is locally defined
+                    - generic [ref=f4e2048]: Has locally defined active purchase price
+              - generic [ref=f4e2054]:
+                - generic [ref=f4e2055]:
+                  - heading "Prices" [level=5] [ref=f4e2056]
+                  - generic [ref=f4e2057]:
+                    - button "Edit" [ref=f4e2058] [cursor=pointer]
+                    - button "List" [ref=f4e2059] [cursor=pointer]
+                    - button "Use Default" [ref=f4e2060] [cursor=pointer]
+                - generic [ref=f4e2062]:
+                  - generic [ref=f4e2063]:
+                    - table [ref=f4e2066]:
+                      - rowgroup [ref=f4e2067]:
+                        - row [ref=f4e2068]:
+                          - columnheader [ref=f4e2069]
+                          - columnheader "Active price" [ref=f4e2070]
+                          - columnheader "Next price" [ref=f4e2071]
+                          - columnheader "Chain price" [ref=f4e2072]
+                      - rowgroup [ref=f4e2073]:
+                        - row [ref=f4e2074]:
+                          - cell "Sales price" [ref=f4e2075]
+                          - cell "21.00 " [ref=f4e2076]:
+                            - text: "21.00"
+                            - generic [ref=f4e2077]: 
+                          - cell "—" [ref=f4e2078]
+                          - cell "17.00" [ref=f4e2079]
+                        - row [ref=f4e2080]:
+                          - cell "Sales price period" [ref=f4e2081]
+                          - cell "11/27/24 -" [ref=f4e2082]
+                          - cell "—" [ref=f4e2083]
+                          - cell "11/14/18 -" [ref=f4e2084]
+                        - row [ref=f4e2085]:
+                          - cell "Gross profit" [ref=f4e2086]
+                          - cell "6.00" [ref=f4e2087]
+                          - cell "—" [ref=f4e2088]
+                          - cell "7.00" [ref=f4e2089]
+                        - row [ref=f4e2090]:
+                          - cell "Gross %" [ref=f4e2091]
+                          - cell "28.57%" [ref=f4e2092]
+                          - cell "—" [ref=f4e2093]
+                          - cell "41.18%" [ref=f4e2094]
+                        - row [ref=f4e2095]:
+                          - cell "VAT rate %" [ref=f4e2096]
+                          - cell "0%" [ref=f4e2097]
+                          - cell "- %" [ref=f4e2098]
+                          - cell "0%" [ref=f4e2099]
+                        - row [ref=f4e2100]:
+                          - cell "Purchase price" [ref=f4e2101]
+                          - cell "15.00 " [ref=f4e2102]:
+                            - text: "15.00"
+                            - generic [ref=f4e2103]: 
+                          - cell "—" [ref=f4e2104]
+                          - cell "10.00" [ref=f4e2105]
+                        - row [ref=f4e2106]:
+                          - cell "Purchase price period" [ref=f4e2107]
+                          - cell "11/17/26 -" [ref=f4e2108]
+                          - cell "—" [ref=f4e2109]
+                          - cell "11/14/18 -" [ref=f4e2110]
+                        - row [ref=f4e2111]:
+                          - cell "Net price" [ref=f4e2112]
+                          - cell "15.00" [ref=f4e2113]
+                          - cell "—" [ref=f4e2114]
+                          - cell "10.00" [ref=f4e2115]
+                    - 'heading "Sales unit type: Kilogram  Reference price 21.00 Per Kilogram" [level=4] [ref=f4e2120]':
+                      - generic [ref=f4e2121] [cursor=pointer]:
+                        - text: "Sales unit type: Kilogram"
+                        - generic [ref=f4e2122]: 
+                        - generic [ref=f4e2123]: Reference price 21.00 Per Kilogram
+                  - generic [ref=f4e2127]:
+                    - generic [ref=f4e2128]: 
+                    - text: Empty
+              - text: 
+              - generic [ref=f4e2134]:
+                - generic [ref=f4e2135]:
+                  - heading "Web resources" [level=5] [ref=f4e2136]
+                  - button "Edit" [ref=f4e2138] [cursor=pointer]
+                - generic [ref=f4e2142]:
+                  - generic [ref=f4e2143]: 
+                  - text: Empty
+              - generic [ref=f4e2149]:
+                - generic [ref=f4e2150]:
+                  - heading "GTIN" [level=5] [ref=f4e2151]
+                  - button "Edit" [ref=f4e2153] [cursor=pointer]
+                - 'heading "Primary GTIN: 2317401100009" [level=4] [ref=f4e2159]'
+              - generic [ref=f4e2166]:
+                - generic [ref=f4e2167]:
+                  - generic [ref=f4e2168]:
+                    - heading "Content declarations" [level=5] [ref=f4e2169]
+                    - button "Add" [ref=f4e2171] [cursor=pointer]
+                  - generic [ref=f4e2174]:
+                    - generic [ref=f4e2175]: 
+                    - text: Empty
+                - text:      
+              - generic [ref=f4e2181]:
+                - generic [ref=f4e2182]:
+                  - heading "Supplier info" [level=5] [ref=f4e2183]
+                  - generic [ref=f4e2184]:
+                    - button "Order" [ref=f4e2185] [cursor=pointer]
+                    - button "Edit" [ref=f4e2187] [cursor=pointer]
+                    - button "Use Default" [disabled] [ref=f4e2188]
+                - generic [ref=f4e2192]:
+                  - generic [ref=f4e2193]:
+                    - generic [ref=f4e2194]:
+                      - generic [ref=f4e2195]: 
+                      - text:  Supplier
+                    - generic "Ordering alternative ID" [ref=f4e2196]:   Ordering alt. ID
+                    - generic [ref=f4e2197]:   Net Cost price
+                    - generic [ref=f4e2198]:   Status
+                    - generic [ref=f4e2199]:   Sales units in order package
+                  - generic [ref=f4e2202]:
+                    - generic [ref=f4e2203]: ABBA SEAFOOD AB (DIREKT)
+                    - generic [ref=f4e2204]: "238"
+                    - generic [ref=f4e2205]:
+                      - generic [ref=f4e2206]: 
+                      - text: "15.00"
+                    - generic [ref=f4e2207]: Active
+                    - generic [ref=f4e2208]: "1"
+                - text:              
+              - generic [ref=f4e2215]:
+                - heading "Dashboard" [level=5] [ref=f4e2216]
+                - button "Edit" [ref=f4e2218] [cursor=pointer]
+            - generic [ref=f4e2219]:
+              - generic [ref=f4e2225]:
+                - generic [ref=f4e2226]:
+                  - heading "Report" [level=5] [ref=f4e2227]
+                  - generic [ref=f4e2230]:
+                    - text:   
+                    - button "" [ref=f4e2231] [cursor=pointer]
+                    - button "" [ref=f4e2233] [cursor=pointer]
+                    - button "" [ref=f4e2235] [cursor=pointer]
+                    - button "" [ref=f4e2237] [cursor=pointer]
+                    - text:  
+                    - button "" [ref=f4e2240] [cursor=pointer]
+                  - button "Edit" [ref=f4e2243] [cursor=pointer]
+                - generic [ref=f4e2246]:
+                  - heading "Loading..." [level=1] [ref=f4e2248]
+                  - generic [ref=f4e2251]:
+                    - button "" [ref=f4e2252] [cursor=pointer]
+                    - heading "Error" [level=1] [ref=f4e2253]
+              - generic [ref=f4e2259]:
+                - generic [ref=f4e2260]:
+                  - heading "Stock data" [level=5] [ref=f4e2261]
+                  - generic [ref=f4e2262]:
+                    - button "To store" [ref=f4e2264] [cursor=pointer]
+                    - button "To department" [ref=f4e2266] [cursor=pointer]
+                    - button "Correction" [ref=f4e2268] [cursor=pointer]
+                    - button "More " [ref=f4e2270] [cursor=pointer]:
+                      - text: More
+                      - generic [ref=f4e2271]: 
+                - generic [ref=f4e2278]:
+                  - generic [ref=f4e2280]:
+                    - generic [ref=f4e2281]: Available quantity
+                    - generic [ref=f4e2283]: "-0.15"
+                  - generic [ref=f4e2285]:
+                    - generic [ref=f4e2286]: In stock
+                    - generic [ref=f4e2288]: "-0.15"
+                  - generic [ref=f4e2290]:
+                    - generic [ref=f4e2291]: Reserved in order
+                    - generic [ref=f4e2293]: "1"
+                  - generic [ref=f4e2295]:
+                    - generic [ref=f4e2296]: Most recent stock count date
+                    - generic [ref=f4e2298]: 3/6/25, 2:07 PM
+                  - generic [ref=f4e2300]:
+                    - generic [ref=f4e2301]: Most recent sold date
+                    - generic [ref=f4e2303]: 10/26/26, 12:54 PM
+                  - generic "The average sale for the previous 7 days based on the last month"
+                  - generic [ref=f4e2305]:
+                    - generic [ref=f4e2306]: Average weighted cost price
+                    - generic [ref=f4e2308]: "15.00"
+                  - generic [ref=f4e2310]:
+                    - generic [ref=f4e2311]: Total stock value
+                    - generic [ref=f4e2313]: "-2.25"
+              - generic [ref=f4e2319]:
+                - heading "Article reports" [level=5] [ref=f4e2321]
+                - generic [ref=f4e2324]:
+                  - generic [ref=f4e2325]:
+                    - generic [ref=f4e2326]: Hourly sales
+                    - button "Open" [ref=f4e2329] [cursor=pointer]
+                  - generic [ref=f4e2330]:
+                    - generic [ref=f4e2331]: Problem articles
+                    - button "Open" [ref=f4e2334] [cursor=pointer]
+                  - generic [ref=f4e2335]:
+                    - generic [ref=f4e2336]: Article Hourly Sales widget
+                    - button "Open" [ref=f4e2339] [cursor=pointer]
+                  - generic [ref=f4e2340]:
+                    - generic [ref=f4e2341]: Hourly sales
+                    - button "Open" [ref=f4e2344] [cursor=pointer]
+                  - generic [ref=f4e2345]:
+                    - generic [ref=f4e2346]: Inventory per item
+                    - button "Open" [ref=f4e2349] [cursor=pointer]
+                  - generic [ref=f4e2350]:
+                    - generic [ref=f4e2351]: Consignment stock status and COGS report
+                    - button "Open" [ref=f4e2354] [cursor=pointer]
+                  - generic [ref=f4e2355]:
+                    - generic [ref=f4e2356]: Shows the traceability history of production batch
+                    - button "Open" [ref=f4e2359] [cursor=pointer]
+              - generic [ref=f4e2365]:
+                - generic [ref=f4e2366]:
+                  - heading "Labels" [level=5] [ref=f4e2367]
+                  - generic [ref=f4e2368]:
+                    - button "Edit" [ref=f4e2369] [cursor=pointer]
+                    - button "Print" [ref=f4e2370] [cursor=pointer]
+                    - button "Download" [ref=f4e2371] [cursor=pointer]
+                - generic [ref=f4e2374]:
+                  - generic [ref=f4e2375]: 
+                  - text: Empty
+              - generic [ref=f4e2381]:
+                - heading "Assortment Details" [level=5] [ref=f4e2383]
+                - generic [ref=f4e2390]:
+                  - generic [ref=f4e2392]:
+                    - generic [ref=f4e2393]: Defined At
+                    - generic [ref=f4e2395]: Top Assortment
+                  - generic [ref=f4e2397]:
+                    - generic [ref=f4e2398]: Assortment Status
+                    - generic [ref=f4e2400]: Active
+                  - generic [ref=f4e2402]:
+                    - generic [ref=f4e2403]: From
+                    - generic [ref=f4e2405]: 11/14/18
+              - generic [ref=f4e2411]:
+                - generic [ref=f4e2412]:
+                  - heading "Extended article information" [level=5] [ref=f4e2413]
+                  - button "Edit" [ref=f4e2415] [cursor=pointer]
+                - generic [ref=f4e2420]:
+                  - generic [ref=f4e2421]: 
+                  - text: Empty
+              - generic [ref=f4e2427]:
+                - generic [ref=f4e2428]:
+                  - generic [ref=f4e2429]:
+                    - heading "Article planograms" [level=5] [ref=f4e2430]
+                    - button "Add" [ref=f4e2432] [cursor=pointer]
+                  - generic [ref=f4e2434]:
+                    - generic [ref=f4e2435]: 
+                    - text: Empty
+                - text:  
+  - generic [ref=f4e2436]:
+    - generic [ref=f4e2437]: 
+    - generic [ref=f4e2438]: Error rendering report, contact administrator

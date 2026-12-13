@@ -1,0 +1,940 @@
+- generic [ref=f4e2]:
+  - generic:
+    - generic: 
+    - generic:
+      - banner [ref=f4e55]:
+        - img "Extenda Logo" [ref=f4e57]
+        - navigation [ref=f4e58]:
+          - list [ref=f4e59]:
+            - listitem [ref=f4e60] [cursor=pointer]:
+              - link "Home" [ref=f4e61]:
+                - /url: "#/dashboards"
+            - listitem [ref=f4e62] [cursor=pointer]:
+              - link "Articles" [ref=f4e63]:
+                - /url: "#/articles/article"
+            - listitem [ref=f4e64] [cursor=pointer]:
+              - link "Inventory" [ref=f4e65]:
+                - /url: "#/stockcorrection/edit"
+            - listitem [ref=f4e66] [cursor=pointer]:
+              - link "Replenishment" [ref=f4e67]:
+                - /url: "#/ordering/list"
+            - listitem [ref=f4e68] [cursor=pointer]:
+              - link "Customers" [ref=f4e69]:
+                - /url: "#/customers/customer/list"
+            - listitem [ref=f4e70] [cursor=pointer]:
+              - link "Sales" [ref=f4e71]:
+                - /url: "#/receipts/list"
+            - listitem [ref=f4e72] [cursor=pointer]:
+              - link "Reconciliations" [ref=f4e73]:
+                - /url: "#/reconciliations/user/list"
+            - listitem [ref=f4e74] [cursor=pointer]:
+              - link "Cash management" [ref=f4e75]:
+                - /url: "#/cash/summary"
+            - listitem [ref=f4e76] [cursor=pointer]:
+              - link "Pick & Collect" [ref=f4e77]:
+                - /url: "#/pickAndCollect/overview"
+            - button "" [ref=f4e78] [cursor=pointer]
+          - generic [ref=f4e81]:
+            - text: 
+            - generic [ref=f4e82]: 
+            - generic [ref=f4e85] [cursor=pointer]:
+              - generic [ref=f4e86]: LIVS
+              - generic [ref=f4e87]: auenM MdmgG
+            - text: 
+      - navigation [ref=f4e89]:
+        - list [ref=f4e90]:
+          - listitem [ref=f4e91]: Articles
+          - listitem [ref=f4e92]: /
+          - listitem [ref=f4e93]: Hierarchies
+        - list
+  - generic [ref=f4e7600]:
+    - generic [ref=f4e7602]:
+      - generic [ref=f4e7604]:
+        - textbox "Id, Name" [active] [ref=f4e7605]
+        - button "Search" [ref=f4e7606] [cursor=pointer]
+      - generic [ref=f4e7608]:
+        - button "" [ref=f4e7609] [cursor=pointer]
+        - text: 
+    - generic [ref=f4e7615]:
+      - generic [ref=f4e7617]:
+        - button "" [ref=f4e7618] [cursor=pointer]
+        - button "20 - 20" [ref=f4e7622] [cursor=pointer]
+      - generic [ref=f4e7624]:
+        - generic [ref=f4e7625] [cursor=pointer]
+        - button "999666 - 999666aa" [ref=f4e7627] [cursor=pointer]
+      - generic [ref=f4e7629]:
+        - button "" [ref=f4e7630] [cursor=pointer]
+        - button "10 - ADMINISTRATION" [ref=f4e7634] [cursor=pointer]
+      - generic [ref=f4e7636]:
+        - generic [ref=f4e7637] [cursor=pointer]
+        - button "2804 - AFRIKANSKE SPESIALITETER_test1" [ref=f4e7639] [cursor=pointer]
+      - generic [ref=f4e7641]:
+        - generic [ref=f4e7642] [cursor=pointer]
+        - button "2803 - AMERIKANSK" [ref=f4e7644] [cursor=pointer]
+      - generic [ref=f4e7646]:
+        - generic [ref=f4e7647] [cursor=pointer]
+        - button "2499 - ANDRE PASTAPRODUKTER" [ref=f4e7649] [cursor=pointer]
+      - generic [ref=f4e7651]:
+        - generic [ref=f4e7652] [cursor=pointer]
+        - button "4515 - ANTISKLIPRODUKTER" [ref=f4e7654] [cursor=pointer]
+      - generic [ref=f4e7656]:
+        - generic [ref=f4e7657] [cursor=pointer]
+        - button "4601 - AVFALLSPOSER/SEKKER" [ref=f4e7659] [cursor=pointer]
+      - generic [ref=f4e7661]:
+        - button "" [ref=f4e7662] [cursor=pointer]
+        - button "3800 - AVISER/BLADER/BØKER" [ref=f4e7666] [cursor=pointer]
+      - generic [ref=f4e7668]:
+        - generic [ref=f4e7669] [cursor=pointer]
+        - button "4516 - AVLØPS, SANERVESKE" [ref=f4e7671] [cursor=pointer]
+      - generic [ref=f4e7673]:
+        - generic [ref=f4e7674] [cursor=pointer]
+        - button "667 - Article hierarchy" [ref=f4e7676] [cursor=pointer]
+      - generic [ref=f4e7678]:
+        - generic [ref=f4e7679] [cursor=pointer]
+        - button "1112223334 - Article hierarchy" [ref=f4e7681] [cursor=pointer]
+      - generic [ref=f4e7683]:
+        - generic [ref=f4e7684] [cursor=pointer]
+        - button "1001253 - Article hierarchy 1001253" [ref=f4e7686] [cursor=pointer]
+      - generic [ref=f4e7688]:
+        - generic [ref=f4e7689] [cursor=pointer]
+        - button "1001255 - Article hierarchy 1001255" [ref=f4e7691] [cursor=pointer]
+      - generic [ref=f4e7693]:
+        - generic [ref=f4e7694] [cursor=pointer]
+        - button "48767 - Article hierarchyTest123" [ref=f4e7696] [cursor=pointer]
+      - generic [ref=f4e7698]:
+        - generic [ref=f4e7699] [cursor=pointer]
+        - button "101777 - ArticleHierarchy101777New" [ref=f4e7701] [cursor=pointer]
+      - generic [ref=f4e7703]:
+        - generic [ref=f4e7704] [cursor=pointer]
+        - button "445566 - AstaPASTA2" [ref=f4e7706] [cursor=pointer]
+      - generic [ref=f4e7708]:
+        - button "" [ref=f4e7709] [cursor=pointer]
+        - button "456654 - AstaPasta" [ref=f4e7713] [cursor=pointer]
+      - generic [ref=f4e7715]:
+        - generic [ref=f4e7716] [cursor=pointer]
+        - button "4103 - BABY ARTIKLER" [ref=f4e7718] [cursor=pointer]
+      - generic [ref=f4e7720]:
+        - generic [ref=f4e7721] [cursor=pointer]
+        - button "4101 - BABY PLEIE" [ref=f4e7723] [cursor=pointer]
+      - generic [ref=f4e7725]:
+        - generic [ref=f4e7726] [cursor=pointer]
+        - button "4100 - BABYPLEIE/BARN/BABY LEKER" [ref=f4e7728] [cursor=pointer]
+      - generic [ref=f4e7730]:
+        - generic [ref=f4e7731] [cursor=pointer]
+        - button "545 - BADRUMSINREDNING" [ref=f4e7733] [cursor=pointer]
+      - generic [ref=f4e7735]:
+        - generic [ref=f4e7736] [cursor=pointer]
+        - button "4604 - BAKEPAPIR" [ref=f4e7738] [cursor=pointer]
+      - generic [ref=f4e7740]:
+        - button "" [ref=f4e7741] [cursor=pointer]
+        - button "6400 - BAKERIVARER - DYPFRYST" [ref=f4e7745] [cursor=pointer]
+      - generic [ref=f4e7747]:
+        - button "" [ref=f4e7748] [cursor=pointer]
+        - button "2000 - BAKERIVARER - LANGTIDSHOLDBARE" [ref=f4e7752] [cursor=pointer]
+      - generic [ref=f4e7754]:
+        - button "" [ref=f4e7755] [cursor=pointer]
+        - button "2200 - BAKEVARER" [ref=f4e7759] [cursor=pointer]
+      - generic [ref=f4e7761]:
+        - generic [ref=f4e7762] [cursor=pointer]
+        - button "4104 - BARN/BABY LEKER" [ref=f4e7764] [cursor=pointer]
+      - generic [ref=f4e7766]:
+        - generic [ref=f4e7767] [cursor=pointer]
+        - button "4000 - BARNEMAT" [ref=f4e7769] [cursor=pointer]
+      - generic [ref=f4e7771]:
+        - generic [ref=f4e7772] [cursor=pointer]
+        - button "4003 - BARNEMAT, DESSERT" [ref=f4e7774] [cursor=pointer]
+      - generic [ref=f4e7776]:
+        - generic [ref=f4e7777] [cursor=pointer]
+        - button "4002 - BARNEMAT, MIDDAG" [ref=f4e7779] [cursor=pointer]
+      - generic [ref=f4e7781]:
+        - generic [ref=f4e7782] [cursor=pointer]
+        - button "4001 - BARNEMAT, TØRR" [ref=f4e7784] [cursor=pointer]
+      - generic [ref=f4e7786]:
+        - generic [ref=f4e7787] [cursor=pointer]
+        - button "4004 - BARNEMAT, ØVRIG" [ref=f4e7789] [cursor=pointer]
+      - generic [ref=f4e7791]:
+        - generic [ref=f4e7792] [cursor=pointer]
+        - button "4005 - BARNESAFT" [ref=f4e7794] [cursor=pointer]
+      - generic [ref=f4e7796]:
+        - generic [ref=f4e7797] [cursor=pointer]
+        - button "5301 - BATTERIER" [ref=f4e7799] [cursor=pointer]
+      - generic [ref=f4e7801]:
+        - generic [ref=f4e7802] [cursor=pointer]
+        - button "4900 - BEKLEDNING" [ref=f4e7804] [cursor=pointer]
+      - generic [ref=f4e7806]:
+        - generic [ref=f4e7807] [cursor=pointer]
+        - button "4999 - BEKLEDNING DIVERSE" [ref=f4e7809] [cursor=pointer]
+      - generic [ref=f4e7811]:
+        - generic [ref=f4e7812] [cursor=pointer]
+        - button "550 - BEKÄMPNING & REDSKAP" [ref=f4e7814] [cursor=pointer]
+      - generic [ref=f4e7816]:
+        - generic [ref=f4e7817] [cursor=pointer]
+        - button "556 - BESLAG & SÄKERHET" [ref=f4e7819] [cursor=pointer]
+      - generic [ref=f4e7821]:
+        - generic [ref=f4e7822] [cursor=pointer]
+        - button "4703 - BESTIKK" [ref=f4e7824] [cursor=pointer]
+      - generic [ref=f4e7826]:
+        - generic [ref=f4e7827] [cursor=pointer]
+        - button "5700 - BIL -OG BÅTPLEIE/UTSTYR" [ref=f4e7829] [cursor=pointer]
+      - generic [ref=f4e7831]:
+        - generic [ref=f4e7832] [cursor=pointer]
+        - button "5702 - BILPLEIE/UTSTYR" [ref=f4e7834] [cursor=pointer]
+      - generic [ref=f4e7836]:
+        - generic [ref=f4e7837] [cursor=pointer]
+        - button "552 - BILVÅRD" [ref=f4e7839] [cursor=pointer]
+      - generic [ref=f4e7841]:
+        - generic [ref=f4e7842] [cursor=pointer]
+        - button "4301 - BIND/SANITETSPRODUKTER" [ref=f4e7844] [cursor=pointer]
+      - generic [ref=f4e7846]:
+        - generic [ref=f4e7847] [cursor=pointer]
+        - button "4102 - BLEIER" [ref=f4e7849] [cursor=pointer]
+      - generic [ref=f4e7851]:
+        - generic [ref=f4e7852] [cursor=pointer]
+        - button "8600 - BLOMSTER, PLANTER OG GJØDSEL" [ref=f4e7854] [cursor=pointer]
+      - generic [ref=f4e7856]:
+        - generic [ref=f4e7857] [cursor=pointer]
+        - button "8601 - BLOMSTER, PLANTER OG TRÆR" [ref=f4e7859] [cursor=pointer]
+      - generic [ref=f4e7861]:
+        - generic [ref=f4e7862] [cursor=pointer]
+        - button "8604 - BLOMSTERJORD/TORV/GJØDSEL/NÆRI" [ref=f4e7864] [cursor=pointer]
+      - generic [ref=f4e7866]:
+        - generic [ref=f4e7867] [cursor=pointer]
+        - button "8603 - BLOMSTERKASSER, POTTER, URNER" [ref=f4e7869] [cursor=pointer]
+      - generic [ref=f4e7871]:
+        - generic [ref=f4e7872] [cursor=pointer]
+        - button "572 - BOLIST" [ref=f4e7874] [cursor=pointer]
+      - generic [ref=f4e7876]:
+        - generic [ref=f4e7877] [cursor=pointer]
+        - button "4700 - BORDDEKNING" [ref=f4e7879] [cursor=pointer]
+      - generic [ref=f4e7881]:
+        - button "" [ref=f4e7882] [cursor=pointer]
+        - button "100 - BRUS/MINERALVANN" [ref=f4e7886] [cursor=pointer]
+      - generic [ref=f4e7888]:
+        - button "" [ref=f4e7889] [cursor=pointer]
+        - button "6500 - BRØD - FERSK" [ref=f4e7893] [cursor=pointer]
+      - generic [ref=f4e7895]:
+        - button "" [ref=f4e7896] [cursor=pointer]
+        - button "6600 - BRØD SMÅVARER - FERSKE" [ref=f4e7900] [cursor=pointer]
+      - generic [ref=f4e7902]:
+        - generic [ref=f4e7903] [cursor=pointer]
+        - button "5600 - BYGGEVARER/MALING/VERKTØY" [ref=f4e7905] [cursor=pointer]
+      - generic [ref=f4e7907]:
+        - generic [ref=f4e7908] [cursor=pointer]
+        - button "5601 - BYGGEVARER/MALING/VERKTØY" [ref=f4e7910] [cursor=pointer]
+      - generic [ref=f4e7912]:
+        - generic [ref=f4e7913] [cursor=pointer]
+        - button "1611 - Bilist" [ref=f4e7915] [cursor=pointer]
+      - generic [ref=f4e7917]:
+        - button "" [ref=f4e7918] [cursor=pointer]
+        - button "12 - Bröd & Mejeri" [ref=f4e7922] [cursor=pointer]
+      - generic [ref=f4e7924]:
+        - generic [ref=f4e7925] [cursor=pointer]
+        - button "16 - Bygg" [ref=f4e7927] [cursor=pointer]
+      - generic [ref=f4e7929]:
+        - button "" [ref=f4e7930] [cursor=pointer]
+        - button "5 - CHARK" [ref=f4e7934] [cursor=pointer]
+      - generic [ref=f4e7936]:
+        - generic [ref=f4e7937] [cursor=pointer]
+        - button "721842071 - CIM AutoTest" [ref=f4e7939] [cursor=pointer]
+      - generic [ref=f4e7941]:
+        - button "" [ref=f4e7942] [cursor=pointer]
+        - button "7200 - DEIGER OG FARSER - FERSKE" [ref=f4e7946] [cursor=pointer]
+      - generic [ref=f4e7948]:
+        - button "" [ref=f4e7949] [cursor=pointer]
+        - button "3300 - DESSERTER" [ref=f4e7953] [cursor=pointer]
+      - generic [ref=f4e7955]:
+        - generic [ref=f4e7956] [cursor=pointer]
+        - button "6300 - DESSERTER DYPFRYSTE OG ISKREM" [ref=f4e7958] [cursor=pointer]
+      - generic [ref=f4e7960]:
+        - generic [ref=f4e7961] [cursor=pointer]
+        - button "5000 - DIVERSE PERS. ARTIKLER" [ref=f4e7963] [cursor=pointer]
+      - generic [ref=f4e7965]:
+        - generic [ref=f4e7966] [cursor=pointer]
+        - button "5001 - DIVERSE PERS. ARTIKLER" [ref=f4e7968] [cursor=pointer]
+      - generic [ref=f4e7970]:
+        - button "" [ref=f4e7971] [cursor=pointer]
+        - button "2 - DJUPFRYST" [ref=f4e7975] [cursor=pointer]
+      - generic [ref=f4e7977]:
+        - generic [ref=f4e7978] [cursor=pointer]
+        - button "3203 - DRESSING" [ref=f4e7980] [cursor=pointer]
+      - generic [ref=f4e7982]:
+        - generic [ref=f4e7983] [cursor=pointer]
+        - button "583 - DRIFTKEM" [ref=f4e7985] [cursor=pointer]
+      - generic [ref=f4e7987]:
+        - generic [ref=f4e7988] [cursor=pointer]
+        - button "4706 - DUKER, BRIKKER, DUKSTOFF" [ref=f4e7990] [cursor=pointer]
+      - generic [ref=f4e7992]:
+        - generic [ref=f4e7993] [cursor=pointer]
+        - button "6302 - DYPFRYSTE DESSERTER EKSKL ISKR" [ref=f4e7995] [cursor=pointer]
+      - generic [ref=f4e7997]:
+        - generic [ref=f4e7998] [cursor=pointer]
+        - button "4804 - DYREARTIKLER - AKVARIUM" [ref=f4e8000] [cursor=pointer]
+      - generic [ref=f4e8002]:
+        - generic [ref=f4e8003] [cursor=pointer]
+        - button "4803 - DYREARTIKLER - FUGL" [ref=f4e8005] [cursor=pointer]
+      - generic [ref=f4e8007]:
+        - generic [ref=f4e8008] [cursor=pointer]
+        - button "4801 - DYREARTIKLER - HUND" [ref=f4e8010] [cursor=pointer]
+      - generic [ref=f4e8012]:
+        - generic [ref=f4e8013] [cursor=pointer]
+        - button "4802 - DYREARTIKLER - KATT" [ref=f4e8015] [cursor=pointer]
+      - generic [ref=f4e8017]:
+        - generic [ref=f4e8018] [cursor=pointer]
+        - button "4805 - DYREARTIKLER - ØVRIG" [ref=f4e8020] [cursor=pointer]
+      - generic [ref=f4e8022]:
+        - generic [ref=f4e8023] [cursor=pointer]
+        - button "4808 - DYREMAT - FUGL" [ref=f4e8025] [cursor=pointer]
+      - generic [ref=f4e8027]:
+        - generic [ref=f4e8028] [cursor=pointer]
+        - button "4806 - DYREMAT - HUND" [ref=f4e8030] [cursor=pointer]
+      - generic [ref=f4e8032]:
+        - generic [ref=f4e8033] [cursor=pointer]
+        - button "4807 - DYREMAT - KATT" [ref=f4e8035] [cursor=pointer]
+      - generic [ref=f4e8037]:
+        - generic [ref=f4e8038] [cursor=pointer]
+        - button "4809 - DYREMAT - ØVRIG" [ref=f4e8040] [cursor=pointer]
+      - generic [ref=f4e8042]:
+        - generic [ref=f4e8043] [cursor=pointer]
+        - button "4800 - DYRESTELL" [ref=f4e8045] [cursor=pointer]
+      - generic [ref=f4e8047]:
+        - generic [ref=f4e8048] [cursor=pointer]
+        - button "573 - DÖRRAR & FÖNSTER" [ref=f4e8050] [cursor=pointer]
+      - generic [ref=f4e8052]:
+        - generic [ref=f4e8053] [cursor=pointer]
+        - button "3202 - EDDIK" [ref=f4e8055] [cursor=pointer]
+      - generic [ref=f4e8057]:
+        - generic [ref=f4e8058] [cursor=pointer]
+        - button "1700 - EGG" [ref=f4e8060] [cursor=pointer]
+      - generic [ref=f4e8062]:
+        - generic [ref=f4e8063] [cursor=pointer]
+        - button "1702 - EGG BRUNE PAKKET" [ref=f4e8065] [cursor=pointer]
+      - generic [ref=f4e8067]:
+        - generic [ref=f4e8068] [cursor=pointer]
+        - button "1705 - EGG FRA FRITTGÅENDE HØNER" [ref=f4e8070] [cursor=pointer]
+      - generic [ref=f4e8072]:
+        - generic [ref=f4e8073] [cursor=pointer]
+        - button "1701 - EGG HVITE PAKKET" [ref=f4e8075] [cursor=pointer]
+      - generic [ref=f4e8077]:
+        - generic [ref=f4e8078] [cursor=pointer]
+        - button "1706 - EGG ØKOLOGISKE" [ref=f4e8080] [cursor=pointer]
+      - generic [ref=f4e8082]:
+        - generic [ref=f4e8083] [cursor=pointer]
+        - button "5303 - ELEKTRISK MATERIELL" [ref=f4e8085] [cursor=pointer]
+      - generic [ref=f4e8087]:
+        - generic [ref=f4e8088] [cursor=pointer]
+        - button "5300 - ELEKTRISK MATERIELL OG BATTERI" [ref=f4e8090] [cursor=pointer]
+      - generic [ref=f4e8092]:
+        - generic [ref=f4e8093] [cursor=pointer]
+        - button "534 - ELTILLBEHÖR" [ref=f4e8095] [cursor=pointer]
+      - generic [ref=f4e8097]:
+        - generic [ref=f4e8098] [cursor=pointer]
+        - button "4701 - ENGANGSERVICE" [ref=f4e8100] [cursor=pointer]
+      - generic [ref=f4e8102]:
+        - generic [ref=f4e8103] [cursor=pointer]
+        - button "1200 - ESSENSER/EKSTRAKTER/GLØGG/TODD" [ref=f4e8105] [cursor=pointer]
+      - generic [ref=f4e8107]:
+        - generic [ref=f4e8108] [cursor=pointer]
+        - button "582 - EXTRAUTRUSTNING" [ref=f4e8110] [cursor=pointer]
+      - generic [ref=f4e8112]:
+        - generic [ref=f4e8113] [cursor=pointer]
+        - button "1610 - El & värme" [ref=f4e8115] [cursor=pointer]
+      - generic [ref=f4e8117]:
+        - button "" [ref=f4e8118] [cursor=pointer]
+        - button "65001 - Excel hierarchy parent" [ref=f4e8122] [cursor=pointer]
+      - generic [ref=f4e8124]:
+        - generic [ref=f4e8125] [cursor=pointer]
+        - button "2147483647 - Excel hierarchy parentttt" [ref=f4e8127] [cursor=pointer]
+      - generic [ref=f4e8129]:
+        - button "" [ref=f4e8130] [cursor=pointer]
+        - button "9998 - Explosives" [ref=f4e8134] [cursor=pointer]
+      - generic [ref=f4e8136]:
+        - button "" [ref=f4e8137] [cursor=pointer]
+        - button "11 - F&G /Blommor" [ref=f4e8141] [cursor=pointer]
+      - generic [ref=f4e8143]:
+        - button "" [ref=f4e8144] [cursor=pointer]
+        - button "5900 - FERDIGMAT - DYPFRYST" [ref=f4e8148] [cursor=pointer]
+      - generic [ref=f4e8150]:
+        - button "" [ref=f4e8151] [cursor=pointer]
+        - button "7700 - FERDIGMAT - FERSK" [ref=f4e8155] [cursor=pointer]
+      - generic [ref=f4e8157]:
+        - generic [ref=f4e8158] [cursor=pointer]
+        - button "4707 - FEST/SELSKAPSARTIKLER" [ref=f4e8160] [cursor=pointer]
+      - generic [ref=f4e8162]:
+        - button "" [ref=f4e8163] [cursor=pointer]
+        - button "6000 - FISK - DYPFRYST" [ref=f4e8167] [cursor=pointer]
+      - generic [ref=f4e8169]:
+        - button "" [ref=f4e8170] [cursor=pointer]
+        - button "8000 - FISK BEARBEIDET (SALTET, RØKT," [ref=f4e8174] [cursor=pointer]
+      - generic [ref=f4e8176]:
+        - button "" [ref=f4e8177] [cursor=pointer]
+        - button "7900 - FISK FERSK" [ref=f4e8181] [cursor=pointer]
+      - generic [ref=f4e8183]:
+        - button "" [ref=f4e8184] [cursor=pointer]
+        - button "14 - FISK I BUTIK" [ref=f4e8188] [cursor=pointer]
+      - generic [ref=f4e8190]:
+        - button "" [ref=f4e8191] [cursor=pointer]
+        - button "8100 - FISKEMAT/DELIKATESSER" [ref=f4e8195] [cursor=pointer]
+      - generic [ref=f4e8197]:
+        - button "" [ref=f4e8198] [cursor=pointer]
+        - button "7100 - FJØRFE - FERSK" [ref=f4e8202] [cursor=pointer]
+      - generic [ref=f4e8204]:
+        - generic [ref=f4e8205] [cursor=pointer]
+        - button "4614 - FOLIE" [ref=f4e8207] [cursor=pointer]
+      - generic [ref=f4e8209]:
+        - generic [ref=f4e8210] [cursor=pointer]
+        - button "1801 - FROKOSTCEREALER" [ref=f4e8212] [cursor=pointer]
+      - generic [ref=f4e8214]:
+        - generic [ref=f4e8215] [cursor=pointer]
+        - button "1804 - FROKOSTGRØTER/MIX" [ref=f4e8217] [cursor=pointer]
+      - generic [ref=f4e8219]:
+        - button "" [ref=f4e8220] [cursor=pointer]
+        - button "6200 - FRUKT / GRØNT - DYPFRYST" [ref=f4e8224] [cursor=pointer]
+      - generic [ref=f4e8226]:
+        - button "" [ref=f4e8227] [cursor=pointer]
+        - button "8300 - FRUKT OG BÆR - FRISK" [ref=f4e8231] [cursor=pointer]
+      - generic [ref=f4e8233]:
+        - button "" [ref=f4e8234] [cursor=pointer]
+        - button "6 - FRUKT,GRÖNT" [ref=f4e8238] [cursor=pointer]
+      - generic [ref=f4e8240]:
+        - generic [ref=f4e8241] [cursor=pointer]
+        - button "4514 - FYRSTIKKER" [ref=f4e8243] [cursor=pointer]
+      - generic [ref=f4e8245]:
+        - generic [ref=f4e8246] [cursor=pointer]
+        - button "1602 - Finbygg" [ref=f4e8248] [cursor=pointer]
+      - generic [ref=f4e8250]:
+        - generic [ref=f4e8251] [cursor=pointer]
+        - button "542 - FÄRG & TILLBEHÖR" [ref=f4e8253] [cursor=pointer]
+      - generic [ref=f4e8255]:
+        - generic [ref=f4e8256] [cursor=pointer]
+        - button "543 - FÖRVARING" [ref=f4e8258] [cursor=pointer]
+      - generic [ref=f4e8260]:
+        - generic [ref=f4e8261] [cursor=pointer]
+        - button "1603 - Färg, Vägg & Golv" [ref=f4e8263] [cursor=pointer]
+      - generic [ref=f4e8265]:
+        - button "" [ref=f4e8266] [cursor=pointer]
+        - button "13 - Färskvaror" [ref=f4e8270] [cursor=pointer]
+      - generic [ref=f4e8272]:
+        - generic [ref=f4e8273] [cursor=pointer]
+        - button "5203 - GARN" [ref=f4e8275] [cursor=pointer]
+      - generic [ref=f4e8277]:
+        - generic [ref=f4e8278] [cursor=pointer]
+        - button "4704 - GLASS OG SERVISE" [ref=f4e8280] [cursor=pointer]
+      - generic [ref=f4e8282]:
+        - generic [ref=f4e8283] [cursor=pointer]
+        - button "547 - GOLV" [ref=f4e8285] [cursor=pointer]
+      - generic [ref=f4e8287]:
+        - generic [ref=f4e8288] [cursor=pointer]
+        - button "574 - GROVBYGG" [ref=f4e8290] [cursor=pointer]
+      - generic [ref=f4e8292]:
+        - button "" [ref=f4e8293] [cursor=pointer]
+        - button "8400 - GRØNNSAKER - FRISKE" [ref=f4e8297] [cursor=pointer]
+      - generic [ref=f4e8299]:
+        - generic [ref=f4e8300] [cursor=pointer]
+        - button "4504 - GULVPLEIEMIDLER" [ref=f4e8302] [cursor=pointer]
+      - generic [ref=f4e8304]:
+        - generic [ref=f4e8305] [cursor=pointer]
+        - button "553 - GÖDNING JORD" [ref=f4e8307] [cursor=pointer]
+      - generic [ref=f4e8309]:
+        - generic [ref=f4e8310] [cursor=pointer]
+        - button "5105 - HAGEMØBLER OG HAGEUTSTYR" [ref=f4e8312] [cursor=pointer]
+      - generic [ref=f4e8314]:
+        - button "" [ref=f4e8315] [cursor=pointer]
+        - button "6700 - HAMB.BRØD, PØLSEBRØD, LOMPER/L" [ref=f4e8319] [cursor=pointer]
+      - generic [ref=f4e8321]:
+        - button "" [ref=f4e8322] [cursor=pointer]
+        - button "3900 - HELSEKOST, VITAMINER" [ref=f4e8326] [cursor=pointer]
+      - generic [ref=f4e8328]:
+        - button "" [ref=f4e8329] [cursor=pointer]
+        - button "370611 - HH1" [ref=f4e8333] [cursor=pointer]
+      - generic [ref=f4e8335]:
+        - generic [ref=f4e8336] [cursor=pointer]
+        - button "5400 - HOBBYARTIKLER, KONTORMATERIELL" [ref=f4e8338] [cursor=pointer]
+      - generic [ref=f4e8340]:
+        - generic [ref=f4e8341] [cursor=pointer]
+        - button "5100 - HUSH. UTSTYR / APPARATER" [ref=f4e8343] [cursor=pointer]
+      - generic [ref=f4e8345]:
+        - generic [ref=f4e8346] [cursor=pointer]
+        - button "5103 - HUSHOLDNINGSAPPARATER" [ref=f4e8348] [cursor=pointer]
+      - generic [ref=f4e8350]:
+        - generic [ref=f4e8351] [cursor=pointer]
+        - button "5106 - HUSHOLDNINGSUTSTYR, DIVERSE" [ref=f4e8353] [cursor=pointer]
+      - generic [ref=f4e8355]:
+        - button "" [ref=f4e8356] [cursor=pointer]
+        - button "6800 - HVETE/WIENERBAKST - FERSK" [ref=f4e8360] [cursor=pointer]
+      - generic [ref=f4e8362]:
+        - generic [ref=f4e8363] [cursor=pointer]
+        - button "4611 - HÅNDKLÆR PAPIR" [ref=f4e8365] [cursor=pointer]
+      - generic [ref=f4e8367]:
+        - generic [ref=f4e8368] [cursor=pointer]
+        - button "5403 - HØYTID -OG PARTY ARTIKLER" [ref=f4e8370] [cursor=pointer]
+      - generic [ref=f4e8372]:
+        - button "" [ref=f4e8373] [cursor=pointer]
+        - button "9900 - IKKE DAGLIGVARE RELATERTE PROD" [ref=f4e8377] [cursor=pointer]
+      - generic [ref=f4e8379]:
+        - generic [ref=f4e8380] [cursor=pointer]
+        - button "4907 - INNERTØY BARN/BABY" [ref=f4e8382] [cursor=pointer]
+      - generic [ref=f4e8384]:
+        - generic [ref=f4e8385] [cursor=pointer]
+        - button "4607 - INNPAKNINGSPAPIR" [ref=f4e8387] [cursor=pointer]
+      - generic [ref=f4e8389]:
+        - generic [ref=f4e8390] [cursor=pointer]
+        - button "4506 - INSEKTSMIDLER" [ref=f4e8392] [cursor=pointer]
+      - generic [ref=f4e8394]:
+        - generic [ref=f4e8395] [cursor=pointer]
+        - button "576 - INTERIÖRBYGG" [ref=f4e8397] [cursor=pointer]
+      - generic [ref=f4e8399]:
+        - generic [ref=f4e8400] [cursor=pointer]
+        - button "4603 - ISBITPOSER" [ref=f4e8402] [cursor=pointer]
+      - generic [ref=f4e8404]:
+        - generic [ref=f4e8405] [cursor=pointer]
+        - button "6301 - ISKREM OG TILBEHØR" [ref=f4e8407] [cursor=pointer]
+      - generic [ref=f4e8409]:
+        - generic [ref=f4e8410] [cursor=pointer]
+        - button "1606 - Inredning" [ref=f4e8412] [cursor=pointer]
+      - generic [ref=f4e8414]:
+        - button "" [ref=f4e8415] [cursor=pointer]
+        - button "1300 - JUICE/NEKTAR" [ref=f4e8419] [cursor=pointer]
+      - generic [ref=f4e8421]:
+        - button "" [ref=f4e8422] [cursor=pointer]
+        - button "800 - KAFFE" [ref=f4e8426] [cursor=pointer]
+      - generic [ref=f4e8428]:
+        - generic [ref=f4e8429] [cursor=pointer]
+        - button "9100 - KAFÉ/FASTFOOD" [ref=f4e8431] [cursor=pointer]
+      - generic [ref=f4e8433]:
+        - generic [ref=f4e8434] [cursor=pointer]
+        - button "9102 - KAFÉVARER - DRIKKE" [ref=f4e8436] [cursor=pointer]
+      - generic [ref=f4e8438]:
+        - generic [ref=f4e8439] [cursor=pointer]
+        - button "9101 - KAFÉVARER - MAT" [ref=f4e8441] [cursor=pointer]
+      - generic [ref=f4e8443]:
+        - generic [ref=f4e8444] [cursor=pointer]
+        - button "3207 - KETCHUP" [ref=f4e8446] [cursor=pointer]
+      - generic [ref=f4e8448]:
+        - button "" [ref=f4e8449] [cursor=pointer]
+        - button "2100 - KJEKS" [ref=f4e8453] [cursor=pointer]
+      - generic [ref=f4e8455]:
+        - generic [ref=f4e8456] [cursor=pointer]
+        - button "5101 - KJØKKENUTSTYR - DIV. REDSKAPER" [ref=f4e8458] [cursor=pointer]
+      - generic [ref=f4e8460]:
+        - generic [ref=f4e8461] [cursor=pointer]
+        - button "5102 - KJØKKENUTSTYR - PLAST" [ref=f4e8463] [cursor=pointer]
+      - generic [ref=f4e8465]:
+        - button "" [ref=f4e8466] [cursor=pointer]
+        - button "5800 - KJØTT - DYPFRYST" [ref=f4e8470] [cursor=pointer]
+      - generic [ref=f4e8472]:
+        - button "" [ref=f4e8473] [cursor=pointer]
+        - button "7000 - KJØTT - FERSK" [ref=f4e8477] [cursor=pointer]
+      - generic [ref=f4e8479]:
+        - button "" [ref=f4e8480] [cursor=pointer]
+        - button "7500 - KJØTT PÅLEGG/POSTEIER" [ref=f4e8484] [cursor=pointer]
+      - generic [ref=f4e8486]:
+        - button "" [ref=f4e8487] [cursor=pointer]
+        - button "7300 - KJØTT PØLSER" [ref=f4e8491] [cursor=pointer]
+      - generic [ref=f4e8493]:
+        - button "" [ref=f4e8494] [cursor=pointer]
+        - button "1 - KOLONIAL" [ref=f4e8498] [cursor=pointer]
+      - generic [ref=f4e8500]:
+        - button "" [ref=f4e8501] [cursor=pointer]
+        - button "5500 - KOMMUNIKASJON/AUDIO-VISUELT UT" [ref=f4e8505] [cursor=pointer]
+      - generic [ref=f4e8507]:
+        - generic [ref=f4e8508] [cursor=pointer]
+        - button "558 - KOMPOSTERING" [ref=f4e8510] [cursor=pointer]
+      - generic [ref=f4e8512]:
+        - button "" [ref=f4e8513] [cursor=pointer]
+        - button "6900 - KONDITORVARER - FERSKE" [ref=f4e8517] [cursor=pointer]
+      - generic [ref=f4e8519]:
+        - generic [ref=f4e8520] [cursor=pointer]
+        - button "5401 - KONTORREKVISITA" [ref=f4e8522] [cursor=pointer]
+      - generic [ref=f4e8524]:
+        - generic [ref=f4e8525] [cursor=pointer]
+        - button "1802 - KORNBLANDINGER" [ref=f4e8527] [cursor=pointer]
+      - generic [ref=f4e8529]:
+        - generic [ref=f4e8530] [cursor=pointer]
+        - button "5402 - KORT (POST, GRATULASJON M.M)" [ref=f4e8532] [cursor=pointer]
+      - generic [ref=f4e8534]:
+        - generic [ref=f4e8535] [cursor=pointer]
+        - button "3103 - KRYDDERIER, ANDRE" [ref=f4e8537] [cursor=pointer]
+      - generic [ref=f4e8539]:
+        - generic [ref=f4e8540] [cursor=pointer]
+        - button "3206 - KRYDDERSAUSER" [ref=f4e8542] [cursor=pointer]
+      - generic [ref=f4e8544]:
+        - generic [ref=f4e8545] [cursor=pointer]
+        - button "3100 - KRYDDERVARER" [ref=f4e8547] [cursor=pointer]
+      - generic [ref=f4e8549]:
+        - button "" [ref=f4e8550] [cursor=pointer]
+        - button "3 - KYLVAROR" [ref=f4e8554] [cursor=pointer]
+      - generic [ref=f4e8556]:
+        - button "" [ref=f4e8557] [cursor=pointer]
+        - button "4 - KÖTT" [ref=f4e8561] [cursor=pointer]
+      - generic [ref=f4e8563]:
+        - generic [ref=f4e8564] [cursor=pointer]
+        - button "4507 - LAMPEOLJE" [ref=f4e8566] [cursor=pointer]
+      - generic [ref=f4e8568]:
+        - generic [ref=f4e8569] [cursor=pointer]
+        - button "2403 - LASAGNE" [ref=f4e8571] [cursor=pointer]
+      - generic [ref=f4e8573]:
+        - generic [ref=f4e8574] [cursor=pointer]
+        - button "4508 - LUFTFRISKERE" [ref=f4e8576] [cursor=pointer]
+      - generic [ref=f4e8578]:
+        - generic [ref=f4e8579] [cursor=pointer]
+        - button "5302 - LYSPÆRER/LYSKILDER" [ref=f4e8581] [cursor=pointer]
+      - generic [ref=f4e8583]:
+        - generic [ref=f4e8584] [cursor=pointer]
+        - button "564 - LÖK & FRÖ" [ref=f4e8586] [cursor=pointer]
+      - generic [ref=f4e8588]:
+        - generic [ref=f4e8589] [cursor=pointer]
+        - button "3204 - MAJONES" [ref=f4e8591] [cursor=pointer]
+      - generic [ref=f4e8593]:
+        - generic [ref=f4e8594] [cursor=pointer]
+        - button "2401 - MAKARONI" [ref=f4e8596] [cursor=pointer]
+      - generic [ref=f4e8598]:
+        - generic [ref=f4e8599] [cursor=pointer]
+        - button "4608 - MATPAPIR" [ref=f4e8601] [cursor=pointer]
+      - generic [ref=f4e8603]:
+        - button "" [ref=f4e8604] [cursor=pointer]
+        - button "8700 - MEDISINUTSALG" [ref=f4e8608] [cursor=pointer]
+      - generic [ref=f4e8610]:
+        - generic [ref=f4e8611] [cursor=pointer]
+        - button "2802 - MEKSIKANSK" [ref=f4e8613] [cursor=pointer]
+      - generic [ref=f4e8615]:
+        - button "" [ref=f4e8616] [cursor=pointer]
+        - button "1500 - MELKEPRODUKTER" [ref=f4e8620] [cursor=pointer]
+      - generic [ref=f4e8622]:
+        - button "" [ref=f4e8623] [cursor=pointer]
+        - button "2500 - MIDDAGSHERMETIKK" [ref=f4e8627] [cursor=pointer]
+      - generic [ref=f4e8629]:
+        - generic [ref=f4e8630] [cursor=pointer]
+        - button "2700 - MIDDAGSRETTER OG TILBEHØR, TØR" [ref=f4e8632] [cursor=pointer]
+      - generic [ref=f4e8634]:
+        - generic [ref=f4e8635] [cursor=pointer]
+        - button "2701 - MIDDAGSRETTER, TØRREDE" [ref=f4e8637] [cursor=pointer]
+      - generic [ref=f4e8639]:
+        - generic [ref=f4e8640] [cursor=pointer]
+        - button "2702 - MIDDAGSTILBEHØR, TØRRET" [ref=f4e8642] [cursor=pointer]
+      - generic [ref=f4e8644]:
+        - generic [ref=f4e8645] [cursor=pointer]
+        - button "4006 - MORSMELKERSTATNING" [ref=f4e8647] [cursor=pointer]
+      - generic [ref=f4e8649]:
+        - generic [ref=f4e8650] [cursor=pointer]
+        - button "4509 - MUS- OG ROTTEGIFT-/FELLER" [ref=f4e8652] [cursor=pointer]
+      - generic [ref=f4e8654]:
+        - button "" [ref=f4e8655] [cursor=pointer]
+        - button "1996 - Mtest" [ref=f4e8659] [cursor=pointer]
+      - generic [ref=f4e8661]:
+        - generic [ref=f4e8662] [cursor=pointer]
+        - button "4510 - MØBELPLEIEMIDLER" [ref=f4e8664] [cursor=pointer]
+      - generic [ref=f4e8666]:
+        - generic [ref=f4e8667] [cursor=pointer]
+        - button "22222 - NEW_AH" [ref=f4e8669] [cursor=pointer]
+      - generic [ref=f4e8671]:
+        - button "" [ref=f4e8672] [cursor=pointer]
+        - button "7 - NON FOOD" [ref=f4e8676] [cursor=pointer]
+      - generic [ref=f4e8678]:
+        - generic [ref=f4e8679] [cursor=pointer]
+        - button "2406 - NUDLER" [ref=f4e8681] [cursor=pointer]
+      - generic [ref=f4e8683]:
+        - button "" [ref=f4e8684] [cursor=pointer]
+        - button "15 - Nonfood" [ref=f4e8688] [cursor=pointer]
+      - generic [ref=f4e8690]:
+        - generic [ref=f4e8691] [cursor=pointer]
+        - button "3201 - OLJE" [ref=f4e8693] [cursor=pointer]
+      - generic [ref=f4e8695]:
+        - generic [ref=f4e8696] [cursor=pointer]
+        - button "4203 - OPPVASK" [ref=f4e8698] [cursor=pointer]
+      - generic [ref=f4e8700]:
+        - button "" [ref=f4e8701] [cursor=pointer]
+        - button "7800 - OST" [ref=f4e8705] [cursor=pointer]
+      - generic [ref=f4e8707]:
+        - generic [ref=f4e8708] [cursor=pointer]
+        - button "9395 - Order generator functional tests" [ref=f4e8710] [cursor=pointer]
+      - generic [ref=f4e8712]:
+        - button "" [ref=f4e8713] [cursor=pointer]
+        - button "9800 - PANT. FLASKER BOKSER KASSER" [ref=f4e8717] [cursor=pointer]
+      - generic [ref=f4e8719]:
+        - generic [ref=f4e8720] [cursor=pointer]
+        - button "4600 - PAPIR, PLAST, FOLIE" [ref=f4e8722] [cursor=pointer]
+      - generic [ref=f4e8724]:
+        - button "" [ref=f4e8725] [cursor=pointer]
+        - button "9000 - PENGESPILL" [ref=f4e8729] [cursor=pointer]
+      - generic [ref=f4e8731]:
+        - generic [ref=f4e8732] [cursor=pointer]
+        - button "4602 - PLASTPOSER-/FOLIE/-FILM" [ref=f4e8734] [cursor=pointer]
+      - generic [ref=f4e8736]:
+        - button "" [ref=f4e8737] [cursor=pointer]
+        - button "8800 - POST" [ref=f4e8741] [cursor=pointer]
+      - generic [ref=f4e8743]:
+        - button "" [ref=f4e8744] [cursor=pointer]
+        - button "8500 - POTETER - FRISKE" [ref=f4e8748] [cursor=pointer]
+      - generic [ref=f4e8750]:
+        - generic [ref=f4e8751] [cursor=pointer]
+        - button "1803 - PUFFEDE VARER" [ref=f4e8753] [cursor=pointer]
+      - generic [ref=f4e8755]:
+        - button "" [ref=f4e8756] [cursor=pointer]
+        - button "1900 - PÅLEGG, SØT -OG HERM." [ref=f4e8760] [cursor=pointer]
+      - generic [ref=f4e8762]:
+        - generic [ref=f4e8763] [cursor=pointer]
+        - button "3205 - REMULADE" [ref=f4e8765] [cursor=pointer]
+      - generic [ref=f4e8767]:
+        - generic [ref=f4e8768] [cursor=pointer]
+        - button "4202 - RENGJØRINGSMIDLER" [ref=f4e8770] [cursor=pointer]
+      - generic [ref=f4e8772]:
+        - generic [ref=f4e8773] [cursor=pointer]
+        - button "4511 - RENSE-, PUSSEMIDLER" [ref=f4e8775] [cursor=pointer]
+      - generic [ref=f4e8777]:
+        - generic [ref=f4e8778] [cursor=pointer]
+        - button "9396 - Replenishment functional tests" [ref=f4e8780] [cursor=pointer]
+      - generic [ref=f4e8782]:
+        - button "" [ref=f4e8783] [cursor=pointer]
+        - button "1400 - SAFT/LESKEDRIKKER" [ref=f4e8787] [cursor=pointer]
+      - generic [ref=f4e8789]:
+        - button "" [ref=f4e8790] [cursor=pointer]
+        - button "7600 - SALATER - FERSKE" [ref=f4e8794] [cursor=pointer]
+      - generic [ref=f4e8796]:
+        - generic [ref=f4e8797] [cursor=pointer]
+        - button "4300 - SANITETSARTIKLER" [ref=f4e8799] [cursor=pointer]
+      - generic [ref=f4e8801]:
+        - button "" [ref=f4e8802] [cursor=pointer]
+        - button "3000 - SAUSER OG BULJONG" [ref=f4e8806] [cursor=pointer]
+      - generic [ref=f4e8808]:
+        - generic [ref=f4e8809] [cursor=pointer]
+        - button "3208 - SENNEP" [ref=f4e8811] [cursor=pointer]
+      - generic [ref=f4e8813]:
+        - button "" [ref=f4e8814] [cursor=pointer]
+        - button "9200 - SERVICE/DRIFTSMIDLER/EMBALLASJ" [ref=f4e8818] [cursor=pointer]
+      - generic [ref=f4e8820]:
+        - generic [ref=f4e8821] [cursor=pointer]
+        - button "4702 - SERVIETTER OG DUKER ENGANGS" [ref=f4e8823] [cursor=pointer]
+      - generic [ref=f4e8825]:
+        - button "" [ref=f4e8826] [cursor=pointer]
+        - button "3400 - SJOKOLADE" [ref=f4e8830] [cursor=pointer]
+      - generic [ref=f4e8832]:
+        - generic [ref=f4e8833] [cursor=pointer]
+        - button "1100 - SJOKOLADEDRIKKER" [ref=f4e8835] [cursor=pointer]
+      - generic [ref=f4e8837]:
+        - generic [ref=f4e8838] [cursor=pointer]
+        - button "6101 - SKALLDYR FROSNE" [ref=f4e8840] [cursor=pointer]
+      - generic [ref=f4e8842]:
+        - generic [ref=f4e8843] [cursor=pointer]
+        - button "6100 - SKALLDYR/SKJELL - DYPFRYST" [ref=f4e8845] [cursor=pointer]
+      - generic [ref=f4e8847]:
+        - button "" [ref=f4e8848] [cursor=pointer]
+        - button "8200 - SKALLDYR/SKJELL - FERSKE" [ref=f4e8852] [cursor=pointer]
+      - generic [ref=f4e8854]:
+        - generic [ref=f4e8855] [cursor=pointer]
+        - button "6102 - SKJELL FROSNE" [ref=f4e8857] [cursor=pointer]
+      - generic [ref=f4e8859]:
+        - generic [ref=f4e8860] [cursor=pointer]
+        - button "4513 - SKOPLEIEMIDLER/LISSER/SÅLER" [ref=f4e8862] [cursor=pointer]
+      - generic [ref=f4e8864]:
+        - generic [ref=f4e8865] [cursor=pointer]
+        - button "581 - SMÖRJMEDEL BIL" [ref=f4e8867] [cursor=pointer]
+      - generic [ref=f4e8869]:
+        - button "" [ref=f4e8870] [cursor=pointer]
+        - button "1600 - SMØR, MARGARIN, FETT" [ref=f4e8874] [cursor=pointer]
+      - generic [ref=f4e8876]:
+        - button "" [ref=f4e8877] [cursor=pointer]
+        - button "3600 - SNACKS" [ref=f4e8881] [cursor=pointer]
+      - generic [ref=f4e8883]:
+        - generic [ref=f4e8884] [cursor=pointer]
+        - button "4904 - SOKKER/STRØMPER DAME" [ref=f4e8886] [cursor=pointer]
+      - generic [ref=f4e8888]:
+        - generic [ref=f4e8889] [cursor=pointer]
+        - button "4905 - SOKKER/STRØMPER HERRE" [ref=f4e8891] [cursor=pointer]
+      - generic [ref=f4e8893]:
+        - generic [ref=f4e8894] [cursor=pointer]
+        - button "2402 - SPAGHETTI" [ref=f4e8896] [cursor=pointer]
+      - generic [ref=f4e8898]:
+        - button "" [ref=f4e8899] [cursor=pointer]
+        - button "8 - SPECIAL" [ref=f4e8903] [cursor=pointer]
+      - generic [ref=f4e8905]:
+        - button "" [ref=f4e8906] [cursor=pointer]
+        - button "7400 - SPEKEVARER" [ref=f4e8910] [cursor=pointer]
+      - generic [ref=f4e8912]:
+        - generic [ref=f4e8913] [cursor=pointer]
+        - button "4705 - STEARINLYS" [ref=f4e8915] [cursor=pointer]
+      - generic [ref=f4e8917]:
+        - generic [ref=f4e8918] [cursor=pointer]
+        - button "4501 - STIVELSE, STRYKESPRAY" [ref=f4e8920] [cursor=pointer]
+      - generic [ref=f4e8922]:
+        - generic [ref=f4e8923] [cursor=pointer]
+        - button "4903 - STRØMPEBUKSER DAME" [ref=f4e8925] [cursor=pointer]
+      - generic [ref=f4e8927]:
+        - generic [ref=f4e8928] [cursor=pointer]
+        - button "571 - STUGOR & PERGOLOR" [ref=f4e8930] [cursor=pointer]
+      - generic [ref=f4e8932]:
+        - button "" [ref=f4e8933] [cursor=pointer]
+        - button "3500 - SUKKERVARER" [ref=f4e8937] [cursor=pointer]
+      - generic [ref=f4e8939]:
+        - generic [ref=f4e8940] [cursor=pointer]
+        - button "2901 - SUPPER" [ref=f4e8942] [cursor=pointer]
+      - generic [ref=f4e8944]:
+        - generic [ref=f4e8945] [cursor=pointer]
+        - button "2404 - TAGLIATELLE" [ref=f4e8947] [cursor=pointer]
+      - generic [ref=f4e8949]:
+        - generic [ref=f4e8950] [cursor=pointer]
+        - button "9313 - TAST - BUTIKKTJENESTER" [ref=f4e8952] [cursor=pointer]
+      - generic [ref=f4e8954]:
+        - generic [ref=f4e8955] [cursor=pointer]
+        - button "9308 - TAST - FERSK FRUKT GRØNT" [ref=f4e8957] [cursor=pointer]
+      - generic [ref=f4e8959]:
+        - generic [ref=f4e8960] [cursor=pointer]
+        - button "9309 - TAST - FERSKE BAKERIVARER" [ref=f4e8962] [cursor=pointer]
+      - generic [ref=f4e8964]:
+        - generic [ref=f4e8965] [cursor=pointer]
+        - button "9305 - TAST - FERSKT KJØTT" [ref=f4e8967] [cursor=pointer]
+      - generic [ref=f4e8969]:
+        - generic [ref=f4e8970] [cursor=pointer]
+        - button "9304 - TAST - TØRRVARER" [ref=f4e8972] [cursor=pointer]
+      - generic [ref=f4e8974]:
+        - generic [ref=f4e8975] [cursor=pointer]
+        - button "9315 - TAST - ØVRIGE FAGHANDEL" [ref=f4e8977] [cursor=pointer]
+      - generic [ref=f4e8979]:
+        - generic [ref=f4e8980] [cursor=pointer]
+        - button "9307 - TAST- FERSK FISK SKALLDYR" [ref=f4e8982] [cursor=pointer]
+      - generic [ref=f4e8984]:
+        - generic [ref=f4e8985] [cursor=pointer]
+        - button "4500 - TEKNISK KJEMISK" [ref=f4e8987] [cursor=pointer]
+      - generic [ref=f4e8989]:
+        - generic [ref=f4e8990] [cursor=pointer]
+        - button "5200 - TEKSTILARTIKLER - HUS OG HJEM" [ref=f4e8992] [cursor=pointer]
+      - generic [ref=f4e8994]:
+        - generic [ref=f4e8995] [cursor=pointer]
+        - button "4502 - TEKSTILFARGER" [ref=f4e8997] [cursor=pointer]
+      - generic [ref=f4e8999]:
+        - generic [ref=f4e9000] [cursor=pointer]
+        - button "5202 - TEPPER, MATTER OG RYER" [ref=f4e9002] [cursor=pointer]
+      - generic [ref=f4e9004]:
+        - generic [ref=f4e9005] [cursor=pointer]
+        - button "1025 - TEST ARTICLE HIERARCHY UNSPECIFIED" [ref=f4e9007] [cursor=pointer]
+      - generic [ref=f4e9009]:
+        - generic [ref=f4e9010] [cursor=pointer]
+        - button "995 - TEST Article hierarchy" [ref=f4e9012] [cursor=pointer]
+      - generic [ref=f4e9014]:
+        - generic [ref=f4e9015] [cursor=pointer]
+        - button "88888 - TEST Article hierarchy" [ref=f4e9017] [cursor=pointer]
+      - generic [ref=f4e9019]:
+        - generic [ref=f4e9020] [cursor=pointer]
+        - button "4612 - TOALETTPAPIR" [ref=f4e9022] [cursor=pointer]
+      - generic [ref=f4e9024]:
+        - button "" [ref=f4e9025] [cursor=pointer]
+        - button "9 - TOBAK,TIDNINGAR" [ref=f4e9029] [cursor=pointer]
+      - generic [ref=f4e9031]:
+        - generic [ref=f4e9032] [cursor=pointer]
+        - button "1203 - TODDY" [ref=f4e9034] [cursor=pointer]
+      - generic [ref=f4e9036]:
+        - generic [ref=f4e9037] [cursor=pointer]
+        - button "2405 - TORTELLINI" [ref=f4e9039] [cursor=pointer]
+      - generic [ref=f4e9041]:
+        - generic [ref=f4e9042] [cursor=pointer]
+        - button "575 - TRÄDGÅRDSBYGG" [ref=f4e9044] [cursor=pointer]
+      - generic [ref=f4e9046]:
+        - generic [ref=f4e9047] [cursor=pointer]
+        - button "554 - TRÄDGÅRDSMASKINER" [ref=f4e9049] [cursor=pointer]
+      - generic [ref=f4e9051]:
+        - generic [ref=f4e9052] [cursor=pointer]
+        - button "544 - TRÄDGÅRDSMÖBLER" [ref=f4e9054] [cursor=pointer]
+      - generic [ref=f4e9056]:
+        - generic [ref=f4e9057] [cursor=pointer]
+        - button "557 - TRÄDGÅRDSREDSKAP" [ref=f4e9059] [cursor=pointer]
+      - generic [ref=f4e9061]:
+        - generic [ref=f4e9062] [cursor=pointer]
+        - button "9990 - Test Article hierachy 9990" [ref=f4e9064] [cursor=pointer]
+      - generic [ref=f4e9066]:
+        - button "" [ref=f4e9067] [cursor=pointer]
+        - button "9991 - Test Article hierachy 9991 (all values)" [ref=f4e9071] [cursor=pointer]
+      - generic [ref=f4e9073]:
+        - generic [ref=f4e9074] [cursor=pointer]
+        - button "987 - Test Gen NOHierarchy" [ref=f4e9076] [cursor=pointer]
+      - generic [ref=f4e9078]:
+        - generic [ref=f4e9079] [cursor=pointer]
+        - button "17 - Test planned 301 heirarchy" [ref=f4e9081] [cursor=pointer]
+      - generic [ref=f4e9083]:
+        - generic [ref=f4e9084] [cursor=pointer]
+        - button "5786786 - TestArticleHierarchy1" [ref=f4e9086] [cursor=pointer]
+      - generic [ref=f4e9088]:
+        - generic [ref=f4e9089] [cursor=pointer]
+        - button "9500 - Testing hierarchy delete (4)" [ref=f4e9091] [cursor=pointer]
+      - generic [ref=f4e9093]:
+        - generic [ref=f4e9094] [cursor=pointer]
+        - button "1609 - Trädgård" [ref=f4e9096] [cursor=pointer]
+      - generic [ref=f4e9098]:
+        - generic [ref=f4e9099] [cursor=pointer]
+        - button "1608 - Trädgård & Säsong" [ref=f4e9101] [cursor=pointer]
+      - generic [ref=f4e9103]:
+        - generic [ref=f4e9104] [cursor=pointer]
+        - button "4613 - TØRKERULLER" [ref=f4e9106] [cursor=pointer]
+      - generic [ref=f4e9108]:
+        - generic [ref=f4e9109] [cursor=pointer]
+        - button "4201 - TØYVASK" [ref=f4e9111] [cursor=pointer]
+      - generic [ref=f4e9113]:
+        - generic [ref=f4e9114] [cursor=pointer]
+        - button "4901 - UNDERTØY DAME" [ref=f4e9116] [cursor=pointer]
+      - generic [ref=f4e9118]:
+        - generic [ref=f4e9119] [cursor=pointer]
+        - button "4902 - UNDERTØY HERRE" [ref=f4e9121] [cursor=pointer]
+      - generic [ref=f4e9123]:
+        - generic [ref=f4e9124] [cursor=pointer]
+        - button "2800 - UTENLANDSKE SPESIALITETER" [ref=f4e9126] [cursor=pointer]
+      - generic [ref=f4e9128]:
+        - generic [ref=f4e9129] [cursor=pointer]
+        - button "2805 - UTENLANDSKE SPESIALITETER, AND" [ref=f4e9131] [cursor=pointer]
+      - generic [ref=f4e9133]:
+        - generic [ref=f4e9134] [cursor=pointer]
+        - button "9300 - VAREGRUPPETASTER" [ref=f4e9136] [cursor=pointer]
+      - generic [ref=f4e9138]:
+        - generic [ref=f4e9139] [cursor=pointer]
+        - button "4200 - VASK, RENGJØRING, HUSPLEIE" [ref=f4e9141] [cursor=pointer]
+      - generic [ref=f4e9143]:
+        - generic [ref=f4e9144] [cursor=pointer]
+        - button "4204 - VASKEREDSKAPER" [ref=f4e9146] [cursor=pointer]
+      - generic [ref=f4e9148]:
+        - generic [ref=f4e9149] [cursor=pointer]
+        - button "539 - VEDELDAT" [ref=f4e9151] [cursor=pointer]
+      - generic [ref=f4e9153]:
+        - generic [ref=f4e9154] [cursor=pointer]
+        - button "551 - VERKTYG" [ref=f4e9156] [cursor=pointer]
+      - generic [ref=f4e9158]:
+        - generic [ref=f4e9159] [cursor=pointer]
+        - button "400 - VIN" [ref=f4e9161] [cursor=pointer]
+      - generic [ref=f4e9163]:
+        - generic [ref=f4e9164] [cursor=pointer]
+        - button "436 - VIN, ALKOHOLFRI" [ref=f4e9166] [cursor=pointer]
+      - generic [ref=f4e9168]:
+        - generic [ref=f4e9169] [cursor=pointer]
+        - button "535 - VITVAROR" [ref=f4e9171] [cursor=pointer]
+      - generic [ref=f4e9173]:
+        - generic [ref=f4e9174] [cursor=pointer]
+        - button "541 - VVS" [ref=f4e9176] [cursor=pointer]
+      - generic [ref=f4e9178]:
+        - generic [ref=f4e9179] [cursor=pointer]
+        - button "1605 - VVS & Bad" [ref=f4e9181] [cursor=pointer]
+      - generic [ref=f4e9183]:
+        - generic [ref=f4e9184] [cursor=pointer]
+        - button "1607 - Verktyg & Beslag" [ref=f4e9186] [cursor=pointer]
+      - generic [ref=f4e9188]:
+        - generic [ref=f4e9189] [cursor=pointer]
+        - button "1604 - Vitvaror" [ref=f4e9191] [cursor=pointer]
+      - generic [ref=f4e9193]:
+        - generic [ref=f4e9194] [cursor=pointer]
+        - button "546 - VÄGG" [ref=f4e9196] [cursor=pointer]
+      - generic [ref=f4e9198]:
+        - generic [ref=f4e9199] [cursor=pointer]
+        - button "537 - VÄRME" [ref=f4e9201] [cursor=pointer]
+      - generic [ref=f4e9203]:
+        - generic [ref=f4e9204] [cursor=pointer]
+        - button "4517 - WC-RENS" [ref=f4e9206] [cursor=pointer]
+      - generic [ref=f4e9208]:
+        - generic [ref=f4e9209] [cursor=pointer]
+        - button "4906 - YTTERTØY BABY/BARN" [ref=f4e9211] [cursor=pointer]
+      - generic [ref=f4e9213]:
+        - generic [ref=f4e9214] [cursor=pointer]
+        - button "199991 - asdf" [ref=f4e9216] [cursor=pointer]
+      - generic [ref=f4e9218]:
+        - generic [ref=f4e9219] [cursor=pointer]
+        - button "1234567890 - hierarchy test A" [ref=f4e9221] [cursor=pointer]
+      - generic [ref=f4e9223]:
+        - button "" [ref=f4e9224] [cursor=pointer]
+        - button "9803 - testtest" [ref=f4e9228] [cursor=pointer]
+      - generic [ref=f4e9230]:
+        - button "" [ref=f4e9231] [cursor=pointer]
+        - button "200 - ØL" [ref=f4e9235] [cursor=pointer]

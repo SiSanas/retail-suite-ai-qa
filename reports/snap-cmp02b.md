@@ -1,0 +1,146 @@
+- generic [active] [ref=f4e1]:
+  - generic [ref=f4e2]:
+    - generic:
+      - generic: 
+      - generic:
+        - banner [ref=f4e55]:
+          - img "Extenda Logo" [ref=f4e57]
+          - navigation [ref=f4e58]:
+            - list [ref=f4e59]:
+              - listitem [ref=f4e60] [cursor=pointer]:
+                - link "Home" [ref=f4e61]:
+                  - /url: "#/dashboards"
+              - listitem [ref=f4e62] [cursor=pointer]:
+                - link "Articles" [ref=f4e63]:
+                  - /url: "#/articles/article"
+              - listitem [ref=f4e64] [cursor=pointer]:
+                - link "Inventory" [ref=f4e65]:
+                  - /url: "#/stockcorrection/edit"
+              - listitem [ref=f4e66] [cursor=pointer]:
+                - link "Replenishment" [ref=f4e67]:
+                  - /url: "#/ordering/list"
+              - listitem [ref=f4e68] [cursor=pointer]:
+                - link "Customers" [ref=f4e69]:
+                  - /url: "#/customers/customer/list"
+              - listitem [ref=f4e70] [cursor=pointer]:
+                - link "Sales" [ref=f4e71]:
+                  - /url: "#/receipts/list"
+              - listitem [ref=f4e72] [cursor=pointer]:
+                - link "Reconciliations" [ref=f4e73]:
+                  - /url: "#/reconciliations/user/list"
+              - listitem [ref=f4e74] [cursor=pointer]:
+                - link "Cash management" [ref=f4e75]:
+                  - /url: "#/cash/summary"
+              - listitem [ref=f4e76] [cursor=pointer]:
+                - link "Pick & Collect" [ref=f4e77]:
+                  - /url: "#/pickAndCollect/overview"
+              - button "" [ref=f4e78] [cursor=pointer]
+            - generic [ref=f4e81]:
+              - text: 
+              - generic [ref=f4e82]: 
+              - generic [ref=f4e85] [cursor=pointer]:
+                - generic [ref=f4e86]: LIVS
+                - generic [ref=f4e87]: auenM MdmgG
+              - text: 
+        - navigation [ref=f4e89]:
+          - list [ref=f4e90]:
+            - listitem [ref=f4e91]: Articles
+            - listitem [ref=f4e92]: /
+            - listitem [ref=f4e93]: Campaigns
+          - list
+    - generic [ref=f4e5462]:
+      - list [ref=f4e5463]:
+        - link "All campaigns" [ref=f4e5464]:
+          - /url: "#/campaigns/list/all"
+        - link "Active discount combinations campaigns" [ref=f4e5465] [cursor=pointer]:
+          - /url: "#/campaigns/list/discountcombinationscampaigns"
+        - link "Top 5 active campaign articles" [ref=f4e5466] [cursor=pointer]:
+          - /url: "#/campaigns/list/topsalesarticles"
+        - link "Top 5 purchase campaign articles" [ref=f4e5467] [cursor=pointer]:
+          - /url: "#/campaigns/list/toppurchasearticles"
+        - text: 
+      - generic [ref=f4e5471]:
+        - generic [ref=f4e5472]:
+          - form [ref=f4e5474]:
+            - generic [ref=f4e5475]:
+              - textbox "Search by campaign ID, name, description..." [ref=f4e5476]
+              - button "" [ref=f4e5477] [cursor=pointer]
+              - button "Search" [ref=f4e5479] [cursor=pointer]
+          - button "New campaign" [ref=f4e5480] [cursor=pointer]
+        - generic [ref=f4e5481]:
+          - generic [ref=f4e5482]:
+            - generic [ref=f4e5483]:
+              - generic [ref=f4e5484]: 
+              - text:  Campaign ID
+            - generic [ref=f4e5485]:   Name
+            - generic [ref=f4e5486]:   Description
+            - generic [ref=f4e5487]:   Just for members
+            - generic [ref=f4e5488]:   Start date
+            - generic [ref=f4e5489]:   End date
+            - generic [ref=f4e5490]: Status
+          - generic [ref=f4e5492]:
+            - button "2014233 Test_Import_Campaign Test promotion V3 No 5/4/17, 12:00 AM 7/29/99, 11:59 PM Active" [ref=f4e5493] [cursor=pointer]:
+              - generic "2014233" [ref=f4e5494]
+              - generic "Test_Import_Campaign" [ref=f4e5495]
+              - generic "Test promotion V3" [ref=f4e5496]
+              - generic "No" [ref=f4e5497]
+              - generic "5/4/17, 12:00 AM" [ref=f4e5498]
+              - generic "7/29/99, 11:59 PM" [ref=f4e5499]
+              - generic "Active" [ref=f4e5500]
+            - button " 2026501 Test discountcombination 0712 2026 No 12/7/26, 12:00 AM 12/20/26, 11:59 PM Active" [ref=f4e5501] [cursor=pointer]:
+              - generic "2026501" [ref=f4e5502]:
+                - generic "Local campaign" [ref=f4e5503]: 
+                - text: "2026501"
+              - generic "Test discountcombination 0712 2026" [ref=f4e5504]
+              - generic "No" [ref=f4e5506]
+              - generic "12/7/26, 12:00 AM" [ref=f4e5507]
+              - generic "12/20/26, 11:59 PM" [ref=f4e5508]
+              - generic "Active" [ref=f4e5509]
+            - button " 2026508 Test cmp 2025514jk No 12/11/26, 12:00 AM 12/23/26, 11:59 PM Active" [ref=f4e5510] [cursor=pointer]:
+              - generic "2026508" [ref=f4e5511]:
+                - generic "Local campaign" [ref=f4e5512]: 
+                - text: "2026508"
+              - generic "Test cmp 2025514jk" [ref=f4e5513]
+              - generic "No" [ref=f4e5515]
+              - generic "12/11/26, 12:00 AM" [ref=f4e5516]
+              - generic "12/23/26, 11:59 PM" [ref=f4e5517]
+              - generic "Active" [ref=f4e5518]
+  - generic [ref=f4e5521]:
+    - generic [ref=f4e5522]:
+      - button [aria-hidden] [ref=f4e5523] [cursor=pointer]: ×
+      - heading "Select campaign filters" [level=4] [ref=f4e5524]
+    - generic [ref=f4e5526]:
+      - generic [ref=f4e5527]:
+        - generic [ref=f4e5528]: By status
+        - generic [ref=f4e5530]:
+          - button "Is selected Created" [ref=f4e5531] [cursor=pointer]:
+            - checkbox "Is selected" [ref=f4e5534]
+            - generic [ref=f4e5535]: Created
+          - button "Is selected Active" [ref=f4e5536] [cursor=pointer]:
+            - checkbox "Is selected" [checked] [ref=f4e5539]
+            - generic [ref=f4e5540]: Active
+          - button "Is selected Expired" [ref=f4e5541] [cursor=pointer]:
+            - checkbox "Is selected" [ref=f4e5544]
+            - generic [ref=f4e5545]: Expired
+          - button "Is selected Deleted" [ref=f4e5546] [cursor=pointer]:
+            - checkbox "Is selected" [ref=f4e5549]
+            - generic [ref=f4e5550]: Deleted
+      - generic [ref=f4e5551]:
+        - generic [ref=f4e5552]: By type
+        - generic [ref=f4e5554]:
+          - button "Is selected Discount combination" [ref=f4e5555] [cursor=pointer]:
+            - checkbox "Is selected" [checked] [ref=f4e5558]
+            - generic [ref=f4e5559]: Discount combination
+          - button "Is selected Promotion" [ref=f4e5560] [cursor=pointer]:
+            - checkbox "Is selected" [checked] [ref=f4e5563]
+            - generic [ref=f4e5564]: Promotion
+      - generic [ref=f4e5565]:
+        - generic [ref=f4e5566]: By scope
+        - generic [ref=f4e5568]:
+          - button "Is selected Local" [ref=f4e5569] [cursor=pointer]:
+            - checkbox "Is selected" [checked] [ref=f4e5572]
+            - generic [ref=f4e5573]: Local
+          - button "Is selected Central" [ref=f4e5574] [cursor=pointer]:
+            - checkbox "Is selected" [checked] [ref=f4e5577]
+            - generic [ref=f4e5578]: Central
+    - button "Confirm" [ref=f4e5580] [cursor=pointer]

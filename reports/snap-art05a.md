@@ -1,0 +1,549 @@
+- generic [ref=f4e2]:
+  - generic:
+    - generic: 
+    - generic:
+      - banner [ref=f4e55]:
+        - img "Extenda Logo" [ref=f4e57]
+        - navigation [ref=f4e58]:
+          - list [ref=f4e59]:
+            - listitem [ref=f4e60] [cursor=pointer]:
+              - link "Home" [ref=f4e61]:
+                - /url: "#/dashboards"
+            - listitem [ref=f4e62] [cursor=pointer]:
+              - link "Articles" [ref=f4e63]:
+                - /url: "#/articles/article"
+            - listitem [ref=f4e64] [cursor=pointer]:
+              - link "Inventory" [ref=f4e65]:
+                - /url: "#/stockcorrection/edit"
+            - listitem [ref=f4e66] [cursor=pointer]:
+              - link "Replenishment" [ref=f4e67]:
+                - /url: "#/ordering/list"
+            - listitem [ref=f4e68] [cursor=pointer]:
+              - link "Customers" [ref=f4e69]:
+                - /url: "#/customers/customer/list"
+            - listitem [ref=f4e70] [cursor=pointer]:
+              - link "Sales" [ref=f4e71]:
+                - /url: "#/receipts/list"
+            - listitem [ref=f4e72] [cursor=pointer]:
+              - link "Reconciliations" [ref=f4e73]:
+                - /url: "#/reconciliations/user/list"
+            - listitem [ref=f4e74] [cursor=pointer]:
+              - link "Cash management" [ref=f4e75]:
+                - /url: "#/cash/summary"
+            - listitem [ref=f4e76] [cursor=pointer]:
+              - link "Pick & Collect" [ref=f4e77]:
+                - /url: "#/pickAndCollect/overview"
+            - button "" [ref=f4e78] [cursor=pointer]
+          - generic [ref=f4e81]:
+            - text: 
+            - generic [ref=f4e82]: 
+            - generic [ref=f4e85] [cursor=pointer]:
+              - generic [ref=f4e86]: LIVS
+              - generic [ref=f4e87]: auenM MdmgG
+            - text: 
+      - navigation [ref=f4e89]:
+        - list [ref=f4e90]:
+          - listitem [ref=f4e91]: Articles
+          - listitem [ref=f4e92]: /
+          - listitem [ref=f4e93]: Articles
+        - list
+  - generic [ref=f4e3002]:
+    - generic [ref=f4e3006]:
+      - form [ref=f4e3009]:
+        - generic [ref=f4e3010]:
+          - generic [ref=f4e3011]:
+            - textbox "Id, Name, GTIN..." [ref=f4e3012]: "238"
+            - button "" [ref=f4e3013] [cursor=pointer]
+            - button "Search" [ref=f4e3015] [cursor=pointer]
+          - generic [ref=f4e3016]: Advanced search
+          - generic [ref=f4e3018]: Reset form
+          - generic [ref=f4e3020]:
+            - generic [ref=f4e3022]:
+              - button "" [ref=f4e3023] [cursor=pointer]
+              - text: 
+            - text: 
+      - generic [ref=f4e3025]:
+        - generic [ref=f4e3026]:
+          - generic [ref=f4e3027]:   Article ID
+          - generic [ref=f4e3028]:
+            - text: 
+            - generic [ref=f4e3029]: 
+            - text: Article name
+        - generic [ref=f4e3031]:
+          - button "9314 test834687936879|" [ref=f4e3032] [cursor=pointer]:
+            - generic [ref=f4e3033]: "9314"
+            - generic [ref=f4e3034]: test834687936879|
+          - button "2385196300003 YTTERFILE" [ref=f4e3035] [cursor=pointer]:
+            - generic [ref=f4e3036]: "2385196300003"
+            - generic [ref=f4e3037]: YTTERFILE
+          - button "7388006200000 UTI VÅR HAGE JULNR" [ref=f4e3038] [cursor=pointer]:
+            - generic [ref=f4e3039]: "7388006200000"
+            - generic [ref=f4e3040]: UTI VÅR HAGE JULNR
+          - button "2386164700009 TILLSIT" [ref=f4e3041] [cursor=pointer]:
+            - generic [ref=f4e3042]: "2386164700009"
+            - generic [ref=f4e3043]: TILLSIT
+          - button "5368 TEST47674646" [ref=f4e3044] [cursor=pointer]:
+            - generic [ref=f4e3045]: "5368"
+            - generic [ref=f4e3046]: TEST47674646
+          - button "10379 SampleArticle2305" [ref=f4e3047] [cursor=pointer]:
+            - generic [ref=f4e3048]: "10379"
+            - generic [ref=f4e3049]: SampleArticle2305
+          - button "2381224000006 STEKFLÄSK RULLE" [ref=f4e3050] [cursor=pointer]:
+            - generic [ref=f4e3051]: "2381224000006"
+            - generic [ref=f4e3052]: STEKFLÄSK RULLE
+          - button "2385195200007 SKINKSTEK VAC KPB" [ref=f4e3053] [cursor=pointer]:
+            - generic [ref=f4e3054]: "2385195200007"
+            - generic [ref=f4e3055]: SKINKSTEK VAC KPB
+          - button "2381907200006 RÖKT FLÄSKFILE" [ref=f4e3056] [cursor=pointer]:
+            - generic [ref=f4e3057]: "2381907200006"
+            - generic [ref=f4e3058]: RÖKT FLÄSKFILE
+          - button "2385196400000 REVBEN KNÄCKTA" [ref=f4e3059] [cursor=pointer]:
+            - generic [ref=f4e3060]: "2385196400000"
+            - generic [ref=f4e3061]: REVBEN KNÄCKTA
+          - button " 23 Pepsi Max 50 cl" [ref=f4e3062] [cursor=pointer]:
+            - generic [ref=f4e3063]:
+              - generic [ref=f4e3064]: 
+              - text: "23"
+            - generic [ref=f4e3065]: Pepsi Max 50 cl
+          - button "25 NewSA21014643" [ref=f4e3066] [cursor=pointer]:
+            - generic [ref=f4e3067]: "25"
+            - generic [ref=f4e3068]: NewSA21014643
+          - button "2385810100002 MINIKALKON" [ref=f4e3069] [cursor=pointer]:
+            - generic [ref=f4e3070]: "2385810100002"
+            - generic [ref=f4e3071]: MINIKALKON
+          - button "2381680300009 MIKROLUTFISK" [ref=f4e3072] [cursor=pointer]:
+            - generic [ref=f4e3073]: "2381680300009"
+            - generic [ref=f4e3074]: MIKROLUTFISK
+          - button "4023800062074 MARSIPANBRÖD" [ref=f4e3075] [cursor=pointer]:
+            - generic [ref=f4e3076]: "4023800062074"
+            - generic [ref=f4e3077]: MARSIPANBRÖD
+          - button "2381680200002 LUTFISK U SKINN" [ref=f4e3078] [cursor=pointer]:
+            - generic [ref=f4e3079]: "2381680200002"
+            - generic [ref=f4e3080]: LUTFISK U SKINN
+          - button "2383561200002 LUTFISK SKINNFRI" [ref=f4e3081] [cursor=pointer]:
+            - generic [ref=f4e3082]: "2383561200002"
+            - generic [ref=f4e3083]: LUTFISK SKINNFRI
+          - button "2381002200000 LUTFISK SKF VAC" [ref=f4e3084] [cursor=pointer]:
+            - generic [ref=f4e3085]: "2381002200000"
+            - generic [ref=f4e3086]: LUTFISK SKF VAC
+          - button "2381680100005 LUTFISK M SKINN" [ref=f4e3087] [cursor=pointer]:
+            - generic [ref=f4e3088]: "2381680100005"
+            - generic [ref=f4e3089]: LUTFISK M SKINN
+          - button "2383560200003 LUTFISK FRYST" [ref=f4e3090] [cursor=pointer]:
+            - generic [ref=f4e3091]: "2383560200003"
+            - generic [ref=f4e3092]: LUTFISK FRYST
+          - button "2381228300003 LAMMSTEK PROVENCAL" [ref=f4e3093] [cursor=pointer]:
+            - generic [ref=f4e3094]: "2381228300003"
+            - generic [ref=f4e3095]: LAMMSTEK PROVENCAL
+          - button "2381228000002 LAMMFIOL MB" [ref=f4e3096] [cursor=pointer]:
+            - generic [ref=f4e3097]: "2381228000002"
+            - generic [ref=f4e3098]: LAMMFIOL MB
+          - button "2387391600001 KYCKLING HEL" [ref=f4e3099] [cursor=pointer]:
+            - generic [ref=f4e3100]: "2387391600001"
+            - generic [ref=f4e3101]: KYCKLING HEL
+          - button "2387390900003 KYCKLING HEL" [ref=f4e3102] [cursor=pointer]:
+            - generic [ref=f4e3103]: "2387390900003"
+            - generic [ref=f4e3104]: KYCKLING HEL
+          - button "2381143700001 KYCKL KASSLER MAGE" [ref=f4e3105] [cursor=pointer]:
+            - generic [ref=f4e3106]: "2381143700001"
+            - generic [ref=f4e3107]: KYCKL KASSLER MAGE
+          - button "2380556000005 KRABBA FÄRSK" [ref=f4e3108] [cursor=pointer]:
+            - generic [ref=f4e3109]: "2380556000005"
+            - generic [ref=f4e3110]: KRABBA FÄRSK
+          - button "2385400100009 KRABBA FÄRSK" [ref=f4e3111] [cursor=pointer]:
+            - generic [ref=f4e3112]: "2385400100009"
+            - generic [ref=f4e3113]: KRABBA FÄRSK
+          - button "2386713700009 KOTLETT BFR HEL" [ref=f4e3114] [cursor=pointer]:
+            - generic [ref=f4e3115]: "2386713700009"
+            - generic [ref=f4e3116]: KOTLETT BFR HEL
+          - button "2386713800006 KOTLETT BFR BITP" [ref=f4e3117] [cursor=pointer]:
+            - generic [ref=f4e3118]: "2386713800006"
+            - generic [ref=f4e3119]: KOTLETT BFR BITP
+          - button "2385195600005 KOTLETT BFR 3DEL" [ref=f4e3120] [cursor=pointer]:
+            - generic [ref=f4e3121]: "2385195600005"
+            - generic [ref=f4e3122]: KOTLETT BFR 3DEL
+          - button "2380060100000 KOKHÖNS" [ref=f4e3123] [cursor=pointer]:
+            - generic [ref=f4e3124]: "2380060100000"
+            - generic [ref=f4e3125]: KOKHÖNS
+          - button "2381220200004 KASSLER BFR 3DEL" [ref=f4e3126] [cursor=pointer]:
+            - generic [ref=f4e3127]: "2381220200004"
+            - generic [ref=f4e3128]: KASSLER BFR 3DEL
+          - button "2385195400001 KARRE BFR" [ref=f4e3129] [cursor=pointer]:
+            - generic [ref=f4e3130]: "2385195400001"
+            - generic [ref=f4e3131]: KARRE BFR
+          - button "2381145100007 KALKONBRÖST MAGERT" [ref=f4e3132] [cursor=pointer]:
+            - generic [ref=f4e3133]: "2381145100007"
+            - generic [ref=f4e3134]: KALKONBRÖST MAGERT
+          - button "2385810300006 JUMBOKALKON" [ref=f4e3135] [cursor=pointer]:
+            - generic [ref=f4e3136]: "2385810300006"
+            - generic [ref=f4e3137]: JUMBOKALKON
+          - button "1002868 ImportCompleteNew1002868_2" [ref=f4e3138] [cursor=pointer]:
+            - generic [ref=f4e3139]: "1002868"
+            - generic [ref=f4e3140]: ImportCompleteNew1002868_2
+          - button "2386713100007 HÖGREV BITP IRL" [ref=f4e3141] [cursor=pointer]:
+            - generic [ref=f4e3142]: "2386713100007"
+            - generic [ref=f4e3143]: HÖGREV BITP IRL
+          - button "2385191900000 HÖGREV" [ref=f4e3144] [cursor=pointer]:
+            - generic [ref=f4e3145]: "2385191900000"
+            - generic [ref=f4e3146]: HÖGREV
+          - button "1000000003277 HÅRPYNT I BOKS" [ref=f4e3147] [cursor=pointer]:
+            - generic [ref=f4e3148]: "1000000003277"
+            - generic [ref=f4e3149]: HÅRPYNT I BOKS
+          - button "2386161100000 HUSHÅLLSOST 26%" [ref=f4e3150] [cursor=pointer]:
+            - generic [ref=f4e3151]: "2386161100000"
+            - generic [ref=f4e3152]: HUSHÅLLSOST 26%
+          - button "2386161300004 HUSHÅLLSOST 26%" [ref=f4e3153] [cursor=pointer]:
+            - generic [ref=f4e3154]: "2386161300004"
+            - generic [ref=f4e3155]: HUSHÅLLSOST 26%
+          - button "2386161400001 HUSHÅLLSOST 17%" [ref=f4e3156] [cursor=pointer]:
+            - generic [ref=f4e3157]: "2386161400001"
+            - generic [ref=f4e3158]: HUSHÅLLSOST 17%
+          - button "2386161200007 HUSHÅLLSOST 17%" [ref=f4e3159] [cursor=pointer]:
+            - generic [ref=f4e3160]: "2386161200007"
+            - generic [ref=f4e3161]: HUSHÅLLSOST 17%
+          - button "42123866 HUBBA ORIGINAL PKT" [ref=f4e3162] [cursor=pointer]:
+            - generic [ref=f4e3163]: "42123866"
+            - generic [ref=f4e3164]: HUBBA ORIGINAL PKT
+          - button "2383200100007 HOLLÄNDSK EDAMER" [ref=f4e3165] [cursor=pointer]:
+            - generic [ref=f4e3166]: "2383200100007"
+            - generic [ref=f4e3167]: HOLLÄNDSK EDAMER
+          - button "7388006900009 HERMAN HEDNING" [ref=f4e3168] [cursor=pointer]:
+            - generic [ref=f4e3169]: "7388006900009"
+            - generic [ref=f4e3170]: HERMAN HEDNING
+          - button "2381072100002 GUSTAFSKORV BIT" [ref=f4e3171] [cursor=pointer]:
+            - generic [ref=f4e3172]: "2381072100002"
+            - generic [ref=f4e3173]: GUSTAFSKORV BIT
+          - button "2381069400009 GRÖNKÅL" [ref=f4e3174] [cursor=pointer]:
+            - generic [ref=f4e3175]: "2381069400009"
+            - generic [ref=f4e3176]: GRÖNKÅL
+          - button "2386550100000 GRANA PADANO" [ref=f4e3177] [cursor=pointer]:
+            - generic [ref=f4e3178]: "2386550100000"
+            - generic [ref=f4e3179]: GRANA PADANO
+          - button "2386713200004 FRANSYSKA BITP IRL" [ref=f4e3180] [cursor=pointer]:
+            - generic [ref=f4e3181]: "2386713200004"
+            - generic [ref=f4e3182]: FRANSYSKA BITP IRL
+          - button "2385190300009 FRANSYSKA" [ref=f4e3183] [cursor=pointer]:
+            - generic [ref=f4e3184]: "2385190300009"
+            - generic [ref=f4e3185]: FRANSYSKA
+          - button "2386714300000 FLÄSKFILÉ FRYST DK" [ref=f4e3186] [cursor=pointer]:
+            - generic [ref=f4e3187]: "2386714300000"
+            - generic [ref=f4e3188]: FLÄSKFILÉ FRYST DK
+          - button "2381907700001 FLÄSKFILÉ FRYST" [ref=f4e3189] [cursor=pointer]:
+            - generic [ref=f4e3190]: "2381907700001"
+            - generic [ref=f4e3191]: FLÄSKFILÉ FRYST
+          - button "2386713600002 FLÄSKFILÉ BRÖRUP" [ref=f4e3192] [cursor=pointer]:
+            - generic [ref=f4e3193]: "2386713600002"
+            - generic [ref=f4e3194]: FLÄSKFILÉ BRÖRUP
+          - button "2386711300003 ENTRECOTE BITP SCO" [ref=f4e3195] [cursor=pointer]:
+            - generic [ref=f4e3196]: "2386711300003"
+            - generic [ref=f4e3197]: ENTRECOTE BITP SCO
+          - button "238 Banan" [active] [ref=f4e3198] [cursor=pointer]:
+            - generic [ref=f4e3199]: "238"
+            - generic [ref=f4e3200]: Banan
+          - button "7332844202238 BURK TVÄTTMEDEL" [ref=f4e3201] [cursor=pointer]:
+            - generic [ref=f4e3202]: "7332844202238"
+            - generic [ref=f4e3203]: BURK TVÄTTMEDEL
+          - button "7332844004238 BURK SOTIG MINST" [ref=f4e3204] [cursor=pointer]:
+            - generic [ref=f4e3205]: "7332844004238"
+            - generic [ref=f4e3206]: BURK SOTIG MINST
+          - button "2386711200006 BIFF BITP SCOT" [ref=f4e3207] [cursor=pointer]:
+            - generic [ref=f4e3208]: "2386711200006"
+            - generic [ref=f4e3209]: BIFF BITP SCOT
+          - button "7388006600008 BARNENS JULTIDNING" [ref=f4e3210] [cursor=pointer]:
+            - generic [ref=f4e3211]: "7388006600008"
+            - generic [ref=f4e3212]: BARNENS JULTIDNING
+          - button "2381225000005 BACON RULLE SKIV" [ref=f4e3213] [cursor=pointer]:
+            - generic [ref=f4e3214]: "2381225000005"
+            - generic [ref=f4e3215]: BACON RULLE SKIV
+          - button "7388014100002 ALLT OM MC" [ref=f4e3216] [cursor=pointer]:
+            - generic [ref=f4e3217]: "7388014100002"
+            - generic [ref=f4e3218]: ALLT OM MC
+          - text: 
+    - generic [ref=f4e3220]:
+      - generic [ref=f4e3222]:
+        - heading "Complete article details" [level=5] [ref=f4e3223]
+        - button "" [ref=f4e3225] [cursor=pointer]
+      - generic [ref=f4e3229]:
+        - generic: 
+        - generic [ref=f4e3234]:
+          - generic [ref=f4e3235]:
+            - generic [ref=f4e3241]:
+              - generic [ref=f4e3242]:
+                - heading "Basic info" [level=5] [ref=f4e3243]
+                - generic [ref=f4e3244]:
+                  - button "Edit" [ref=f4e3245] [cursor=pointer]
+                  - button "Details" [ref=f4e3246] [cursor=pointer]
+                  - button "" [ref=f4e3247] [cursor=pointer]
+              - generic [ref=f4e3251]:
+                - generic [ref=f4e3254]:
+                  - generic [ref=f4e3258]:
+                    - generic [ref=f4e3259]: Article ID
+                    - generic [ref=f4e3261]: "238"
+                  - generic [ref=f4e3263]:
+                    - generic [ref=f4e3264]: Name
+                    - generic [ref=f4e3266]: Banan
+                  - generic [ref=f4e3268]:
+                    - generic [ref=f4e3269]: Article type
+                    - generic [ref=f4e3271]: Normal
+                  - generic [ref=f4e3273]:
+                    - generic [ref=f4e3274]: Article hierarchy
+                    - generic [ref=f4e3276]: FRUKT,GRÖNT > FRUKT > CITRUS
+                  - generic [ref=f4e3278]:
+                    - generic [ref=f4e3279]: Barcode
+                    - generic [ref=f4e3281]: "2317401100009"
+                  - generic [ref=f4e3283]:
+                    - generic [ref=f4e3284]: Barcode status
+                    - generic [ref=f4e3286]: Active
+                  - generic [ref=f4e3288]:
+                    - generic [ref=f4e3289]: Supplier
+                    - generic [ref=f4e3291]: ABBA SEAFOOD AB (DIREKT)
+                  - generic [ref=f4e3293]:
+                    - generic [ref=f4e3294]: Supplier type
+                    - generic [ref=f4e3296]: Supplier
+                  - generic [ref=f4e3298]:
+                    - generic [ref=f4e3299]: Ordering alt. ID
+                    - generic [ref=f4e3301]: "238"
+                  - generic [ref=f4e3303]:
+                    - generic [ref=f4e3304]: Receipt text
+                    - generic [ref=f4e3306]: Banan
+                  - generic [ref=f4e3308]:
+                    - generic [ref=f4e3309]: Label text 2
+                    - generic [ref=f4e3311]: label 2 mass update change
+                  - generic [ref=f4e3313]:
+                    - generic [ref=f4e3314]: Label text 3
+                    - generic [ref=f4e3316]: test123
+                - generic [ref=f4e3317]:
+                  - generic [ref=f4e3318]: Active sales price is locally defined
+                  - generic [ref=f4e3319]: Has locally defined active purchase price
+            - generic [ref=f4e3325]:
+              - generic [ref=f4e3326]:
+                - heading "Prices" [level=5] [ref=f4e3327]
+                - generic [ref=f4e3328]:
+                  - button "Edit" [ref=f4e3329] [cursor=pointer]
+                  - button "List" [ref=f4e3330] [cursor=pointer]
+                  - button "Use Default" [ref=f4e3331] [cursor=pointer]
+              - generic [ref=f4e3333]:
+                - generic [ref=f4e3334]:
+                  - table [ref=f4e3337]:
+                    - rowgroup [ref=f4e3338]:
+                      - row [ref=f4e3339]:
+                        - columnheader [ref=f4e3340]
+                        - columnheader "Active price" [ref=f4e3341]
+                        - columnheader "Next price" [ref=f4e3342]
+                        - columnheader "Chain price" [ref=f4e3343]
+                    - rowgroup [ref=f4e3344]:
+                      - row [ref=f4e3345]:
+                        - cell "Sales price" [ref=f4e3346]
+                        - cell "21.00 " [ref=f4e3347]:
+                          - text: "21.00"
+                          - generic [ref=f4e3348]: 
+                        - cell "—" [ref=f4e3349]
+                        - cell "17.00" [ref=f4e3350]
+                      - row [ref=f4e3351]:
+                        - cell "Sales price period" [ref=f4e3352]
+                        - cell "11/27/24 -" [ref=f4e3353]
+                        - cell "—" [ref=f4e3354]
+                        - cell "11/14/18 -" [ref=f4e3355]
+                      - row [ref=f4e3356]:
+                        - cell "Gross profit" [ref=f4e3357]
+                        - cell "6.00" [ref=f4e3358]
+                        - cell "—" [ref=f4e3359]
+                        - cell "7.00" [ref=f4e3360]
+                      - row [ref=f4e3361]:
+                        - cell "Gross %" [ref=f4e3362]
+                        - cell "28.57%" [ref=f4e3363]
+                        - cell "—" [ref=f4e3364]
+                        - cell "41.18%" [ref=f4e3365]
+                      - row [ref=f4e3366]:
+                        - cell "VAT rate %" [ref=f4e3367]
+                        - cell "0%" [ref=f4e3368]
+                        - cell "- %" [ref=f4e3369]
+                        - cell "0%" [ref=f4e3370]
+                      - row [ref=f4e3371]:
+                        - cell "Purchase price" [ref=f4e3372]
+                        - cell "15.00 " [ref=f4e3373]:
+                          - text: "15.00"
+                          - generic [ref=f4e3374]: 
+                        - cell "—" [ref=f4e3375]
+                        - cell "10.00" [ref=f4e3376]
+                      - row [ref=f4e3377]:
+                        - cell "Purchase price period" [ref=f4e3378]
+                        - cell "11/17/26 -" [ref=f4e3379]
+                        - cell "—" [ref=f4e3380]
+                        - cell "11/14/18 -" [ref=f4e3381]
+                      - row [ref=f4e3382]:
+                        - cell "Net price" [ref=f4e3383]
+                        - cell "15.00" [ref=f4e3384]
+                        - cell "—" [ref=f4e3385]
+                        - cell "10.00" [ref=f4e3386]
+                  - 'heading "Sales unit type: Kilogram  Reference price 21.00 Per Kilogram" [level=4] [ref=f4e3391]':
+                    - generic [ref=f4e3392] [cursor=pointer]:
+                      - text: "Sales unit type: Kilogram"
+                      - generic [ref=f4e3393]: 
+                      - generic [ref=f4e3394]: Reference price 21.00 Per Kilogram
+                - generic [ref=f4e3398]:
+                  - generic [ref=f4e3399]: 
+                  - text: Empty
+            - text: 
+            - generic [ref=f4e3405]:
+              - generic [ref=f4e3406]:
+                - heading "Web resources" [level=5] [ref=f4e3407]
+                - button "Edit" [ref=f4e3409] [cursor=pointer]
+              - generic [ref=f4e3413]:
+                - generic [ref=f4e3414]: 
+                - text: Empty
+            - generic [ref=f4e3420]:
+              - generic [ref=f4e3421]:
+                - heading "GTIN" [level=5] [ref=f4e3422]
+                - button "Edit" [ref=f4e3424] [cursor=pointer]
+              - 'heading "Primary GTIN: 2317401100009" [level=4] [ref=f4e3430]'
+            - generic [ref=f4e3437]:
+              - generic [ref=f4e3438]:
+                - generic [ref=f4e3439]:
+                  - heading "Content declarations" [level=5] [ref=f4e3440]
+                  - button "Add" [ref=f4e3442] [cursor=pointer]
+                - generic [ref=f4e3445]:
+                  - generic [ref=f4e3446]: 
+                  - text: Empty
+              - text:      
+            - generic [ref=f4e3452]:
+              - generic [ref=f4e3453]:
+                - heading "Supplier info" [level=5] [ref=f4e3454]
+                - generic [ref=f4e3455]:
+                  - button "Order" [ref=f4e3456] [cursor=pointer]
+                  - button "Edit" [ref=f4e3458] [cursor=pointer]
+                  - button "Use Default" [disabled] [ref=f4e3459]
+              - generic [ref=f4e3463]:
+                - generic [ref=f4e3464]:
+                  - generic [ref=f4e3465]:
+                    - generic [ref=f4e3466]: 
+                    - text:  Supplier
+                  - generic "Ordering alternative ID" [ref=f4e3467]:   Ordering alt. ID
+                  - generic [ref=f4e3468]:   Net Cost price
+                  - generic [ref=f4e3469]:   Status
+                  - generic [ref=f4e3470]:   Sales units in order package
+                - generic [ref=f4e3473]:
+                  - generic [ref=f4e3474]: ABBA SEAFOOD AB (DIREKT)
+                  - generic [ref=f4e3475]: "238"
+                  - generic [ref=f4e3476]:
+                    - generic [ref=f4e3477]: 
+                    - text: "15.00"
+                  - generic [ref=f4e3478]: Active
+                  - generic [ref=f4e3479]: "1"
+              - text:              
+            - generic [ref=f4e3486]:
+              - heading "Dashboard" [level=5] [ref=f4e3487]
+              - button "Edit" [ref=f4e3489] [cursor=pointer]
+          - generic [ref=f4e3490]:
+            - generic [ref=f4e3496]:
+              - generic [ref=f4e3497]:
+                - heading "Report" [level=5] [ref=f4e3498]
+                - generic [ref=f4e3501]:
+                  - text:   
+                  - button "" [ref=f4e3502] [cursor=pointer]
+                  - button "" [ref=f4e3504] [cursor=pointer]
+                  - button "" [ref=f4e3506] [cursor=pointer]
+                  - button "" [ref=f4e3508] [cursor=pointer]
+                  - text:  
+                  - button "" [ref=f4e3511] [cursor=pointer]
+                - button "Edit" [ref=f4e3514] [cursor=pointer]
+              - generic [ref=f4e3517]:
+                - heading "Loading..." [level=1] [ref=f4e3519]
+                - generic [ref=f4e3522]:
+                  - button "" [ref=f4e3523] [cursor=pointer]
+                  - heading "Error" [level=1] [ref=f4e3524]
+            - generic [ref=f4e3530]:
+              - generic [ref=f4e3531]:
+                - heading "Stock data" [level=5] [ref=f4e3532]
+                - generic [ref=f4e3533]:
+                  - button "To store" [ref=f4e3535] [cursor=pointer]
+                  - button "To department" [ref=f4e3537] [cursor=pointer]
+                  - button "Correction" [ref=f4e3539] [cursor=pointer]
+                  - button "More " [ref=f4e3541] [cursor=pointer]:
+                    - text: More
+                    - generic [ref=f4e3542]: 
+              - generic [ref=f4e3549]:
+                - generic [ref=f4e3551]:
+                  - generic [ref=f4e3552]: Available quantity
+                  - generic [ref=f4e3554]: "-0.15"
+                - generic [ref=f4e3556]:
+                  - generic [ref=f4e3557]: In stock
+                  - generic [ref=f4e3559]: "-0.15"
+                - generic [ref=f4e3561]:
+                  - generic [ref=f4e3562]: Reserved in order
+                  - generic [ref=f4e3564]: "1"
+                - generic [ref=f4e3566]:
+                  - generic [ref=f4e3567]: Most recent stock count date
+                  - generic [ref=f4e3569]: 3/6/25, 2:07 PM
+                - generic [ref=f4e3571]:
+                  - generic [ref=f4e3572]: Most recent sold date
+                  - generic [ref=f4e3574]: 10/26/26, 12:54 PM
+                - generic "The average sale for the previous 7 days based on the last month"
+                - generic [ref=f4e3576]:
+                  - generic [ref=f4e3577]: Average weighted cost price
+                  - generic [ref=f4e3579]: "15.00"
+                - generic [ref=f4e3581]:
+                  - generic [ref=f4e3582]: Total stock value
+                  - generic [ref=f4e3584]: "-2.25"
+            - generic [ref=f4e3590]:
+              - heading "Article reports" [level=5] [ref=f4e3592]
+              - generic [ref=f4e3595]:
+                - generic [ref=f4e3596]:
+                  - generic [ref=f4e3597]: Hourly sales
+                  - button "Open" [ref=f4e3600] [cursor=pointer]
+                - generic [ref=f4e3601]:
+                  - generic [ref=f4e3602]: Problem articles
+                  - button "Open" [ref=f4e3605] [cursor=pointer]
+                - generic [ref=f4e3606]:
+                  - generic [ref=f4e3607]: Article Hourly Sales widget
+                  - button "Open" [ref=f4e3610] [cursor=pointer]
+                - generic [ref=f4e3611]:
+                  - generic [ref=f4e3612]: Hourly sales
+                  - button "Open" [ref=f4e3615] [cursor=pointer]
+                - generic [ref=f4e3616]:
+                  - generic [ref=f4e3617]: Inventory per item
+                  - button "Open" [ref=f4e3620] [cursor=pointer]
+                - generic [ref=f4e3621]:
+                  - generic [ref=f4e3622]: Consignment stock status and COGS report
+                  - button "Open" [ref=f4e3625] [cursor=pointer]
+                - generic [ref=f4e3626]:
+                  - generic [ref=f4e3627]: Shows the traceability history of production batch
+                  - button "Open" [ref=f4e3630] [cursor=pointer]
+            - generic [ref=f4e3636]:
+              - generic [ref=f4e3637]:
+                - heading "Labels" [level=5] [ref=f4e3638]
+                - generic [ref=f4e3639]:
+                  - button "Edit" [ref=f4e3640] [cursor=pointer]
+                  - button "Print" [ref=f4e3641] [cursor=pointer]
+                  - button "Download" [ref=f4e3642] [cursor=pointer]
+              - generic [ref=f4e3645]:
+                - generic [ref=f4e3646]: 
+                - text: Empty
+            - generic [ref=f4e3652]:
+              - heading "Assortment Details" [level=5] [ref=f4e3654]
+              - generic [ref=f4e3661]:
+                - generic [ref=f4e3663]:
+                  - generic [ref=f4e3664]: Defined At
+                  - generic [ref=f4e3666]: Top Assortment
+                - generic [ref=f4e3668]:
+                  - generic [ref=f4e3669]: Assortment Status
+                  - generic [ref=f4e3671]: Active
+                - generic [ref=f4e3673]:
+                  - generic [ref=f4e3674]: From
+                  - generic [ref=f4e3676]: 11/14/18
+            - generic [ref=f4e3682]:
+              - generic [ref=f4e3683]:
+                - heading "Extended article information" [level=5] [ref=f4e3684]
+                - button "Edit" [ref=f4e3686] [cursor=pointer]
+              - generic [ref=f4e3691]:
+                - generic [ref=f4e3692]: 
+                - text: Empty
+            - generic [ref=f4e3698]:
+              - generic [ref=f4e3699]:
+                - generic [ref=f4e3700]:
+                  - heading "Article planograms" [level=5] [ref=f4e3701]
+                  - button "Add" [ref=f4e3703] [cursor=pointer]
+                - generic [ref=f4e3705]:
+                  - generic [ref=f4e3706]: 
+                  - text: Empty
+              - text:  

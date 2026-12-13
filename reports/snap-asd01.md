@@ -1,0 +1,292 @@
+- generic [ref=f4e2]:
+  - generic:
+    - generic: 
+    - generic:
+      - banner [ref=f4e55]:
+        - img "Extenda Logo" [ref=f4e57]
+        - navigation [ref=f4e58]:
+          - list [ref=f4e59]:
+            - listitem [ref=f4e60] [cursor=pointer]:
+              - link "Home" [ref=f4e61]:
+                - /url: "#/dashboards"
+            - listitem [ref=f4e62] [cursor=pointer]:
+              - link "Articles" [ref=f4e63]:
+                - /url: "#/articles/article"
+            - listitem [ref=f4e64] [cursor=pointer]:
+              - link "Inventory" [ref=f4e65]:
+                - /url: "#/stockcorrection/edit"
+            - listitem [ref=f4e66] [cursor=pointer]:
+              - link "Replenishment" [ref=f4e67]:
+                - /url: "#/ordering/list"
+            - listitem [ref=f4e68] [cursor=pointer]:
+              - link "Customers" [ref=f4e69]:
+                - /url: "#/customers/customer/list"
+            - listitem [ref=f4e70] [cursor=pointer]:
+              - link "Sales" [ref=f4e71]:
+                - /url: "#/receipts/list"
+            - listitem [ref=f4e72] [cursor=pointer]:
+              - link "Reconciliations" [ref=f4e73]:
+                - /url: "#/reconciliations/user/list"
+            - listitem [ref=f4e74] [cursor=pointer]:
+              - link "Cash management" [ref=f4e75]:
+                - /url: "#/cash/summary"
+            - listitem [ref=f4e76] [cursor=pointer]:
+              - link "Pick & Collect" [ref=f4e77]:
+                - /url: "#/pickAndCollect/overview"
+            - button "" [ref=f4e78] [cursor=pointer]
+          - generic [ref=f4e81]:
+            - text: 
+            - generic [ref=f4e82]: 
+            - generic [ref=f4e85] [cursor=pointer]:
+              - generic [ref=f4e86]: LIVS
+              - generic [ref=f4e87]: auenM MdmgG
+            - text: 
+      - navigation [ref=f4e89]:
+        - list [ref=f4e90]:
+          - listitem [ref=f4e91]: Articles
+          - listitem [ref=f4e92]: /
+          - listitem [ref=f4e93]: Active store data
+        - list
+  - generic [ref=f4e5074]:
+    - generic [ref=f4e5076]:
+      - list [ref=f4e5078]:
+        - listitem [ref=f4e5079]:
+          - generic [ref=f4e5080]: Current
+        - listitem [ref=f4e5081]:
+          - generic [ref=f4e5082] [cursor=pointer]: Future
+        - listitem [ref=f4e5083]:
+          - generic [ref=f4e5084] [cursor=pointer]: Historical
+        - listitem [ref=f4e5085]:
+          - generic [ref=f4e5086] [cursor=pointer]: 
+      - generic [ref=f4e5090]:
+        - generic [ref=f4e5091]:
+          - heading "Categories" [level=5] [ref=f4e5093]
+          - generic [ref=f4e5095] [cursor=pointer]:
+            - checkbox "Items with content" [checked] [ref=f4e5096]
+            - generic [ref=f4e5097]: Items with content
+        - generic [ref=f4e5098]:
+          - generic [ref=f4e5100]:
+            - heading "Articles and labels changes " [level=4] [ref=f4e5102]:
+              - generic [ref=f4e5103] [cursor=pointer]:
+                - text: Articles and labels changes
+                - generic [ref=f4e5104]: 
+            - list [ref=f4e5109]:
+              - button "Labels to print - exported to POS (29)" [ref=f4e5110] [cursor=pointer]
+          - generic [ref=f4e5112]:
+            - heading "Campaign information " [level=4] [ref=f4e5114]:
+              - generic [ref=f4e5115] [cursor=pointer]:
+                - text: Campaign information
+                - generic [ref=f4e5116]: 
+            - text:  
+    - generic [ref=f4e5119]:
+      - generic [ref=f4e5120]:
+        - heading "Details" [level=5] [ref=f4e5122]
+        - generic [ref=f4e5124]:
+          - button "Print" [ref=f4e5125] [cursor=pointer]
+          - button "" [ref=f4e5126] [cursor=pointer]
+      - generic [ref=f4e5128]:
+        - generic [ref=f4e5130]:
+          - generic [ref=f4e5132]:
+            - generic [ref=f4e5133]:
+              - generic [ref=f4e5134]: Articles with changes 0
+              - generic [ref=f4e5135]: Labels to print 36
+            - generic [ref=f4e5138]:
+              - generic [ref=f4e5139]:
+                - generic [ref=f4e5140] [cursor=pointer]: 14 of Standard 6x5
+                - button "" [ref=f4e5141] [cursor=pointer]
+              - generic [ref=f4e5143]:
+                - generic [ref=f4e5144] [cursor=pointer]: 2 of RSPOS
+                - button "" [ref=f4e5145] [cursor=pointer]
+              - generic [ref=f4e5147]:
+                - generic [ref=f4e5148] [cursor=pointer]: 14 of Standard 3x5
+                - button "" [ref=f4e5149] [cursor=pointer]
+              - generic [ref=f4e5151]:
+                - generic [ref=f4e5152] [cursor=pointer]: 5 of Standard 50x70
+                - button "" [ref=f4e5153] [cursor=pointer]
+              - generic [ref=f4e5155]:
+                - generic [ref=f4e5156] [cursor=pointer]: 1 of Standard A4
+                - button "" [ref=f4e5157] [cursor=pointer]
+          - generic [ref=f4e5159]:
+            - generic [ref=f4e5160]:
+              - generic "Select all articles" [ref=f4e5162] [cursor=pointer]:
+                - checkbox "Select all articles" [checked] [ref=f4e5163]
+              - generic [ref=f4e5164]: Article ID
+              - generic [ref=f4e5165]: Article name
+              - generic [ref=f4e5166]: GTIN
+              - generic [ref=f4e5167]: Ordering alt. ID
+              - generic [ref=f4e5168]: Sales price
+              - generic [ref=f4e5169]: Sales price change
+              - generic [ref=f4e5170]:   Labels
+              - generic [ref=f4e5171]: Action
+            - generic [ref=f4e5173]:
+              - button "1 Test artikel Test Updae 5569 12345 30.00 1 " [ref=f4e5174] [cursor=pointer]:
+                - checkbox [checked] [ref=f4e5177]
+                - generic "1" [ref=f4e5178]
+                - generic "Test artikel Test Updae" [ref=f4e5179]
+                - generic "5569" [ref=f4e5180]
+                - generic "12345" [ref=f4e5181]
+                - generic [ref=f4e5182]: "30.00"
+                - generic [ref=f4e5184]: "1"
+                - button "" [disabled] [ref=f4e5186]
+              - button "2 Test artikel gruppe 2 2 0.01 1 " [ref=f4e5188] [cursor=pointer]:
+                - checkbox [checked] [ref=f4e5191]
+                - generic "2" [ref=f4e5192]
+                - generic "Test artikel gruppe" [ref=f4e5193]
+                - generic "2" [ref=f4e5194]
+                - generic "2" [ref=f4e5195]
+                - generic [ref=f4e5196]: "0.01"
+                - generic [ref=f4e5198]: "1"
+                - button "" [disabled] [ref=f4e5200]
+              - button "4 FICUS TREE H 140 CM SILVER_6 7058782129917 56789 19.66 1 " [ref=f4e5202] [cursor=pointer]:
+                - checkbox [checked] [ref=f4e5205]
+                - generic "4" [ref=f4e5206]
+                - generic "FICUS TREE H 140 CM SILVER_6" [ref=f4e5207]
+                - generic "7058782129917" [ref=f4e5208]
+                - generic "56789" [ref=f4e5209]
+                - generic [ref=f4e5210]: "19.66"
+                - generic [ref=f4e5212]: "1"
+                - button "" [disabled] [ref=f4e5214]
+              - button "8 Removed from assortment 1 " [ref=f4e5216] [cursor=pointer]:
+                - checkbox [checked] [ref=f4e5219]
+                - generic "8" [ref=f4e5220]
+                - generic "Removed from assortment" [ref=f4e5221]
+                - generic [ref=f4e5226]: "1"
+                - button "" [disabled] [ref=f4e5228]
+              - button "11 Mars123 5000159491587 5000159491587 11.00 1 " [ref=f4e5230] [cursor=pointer]:
+                - checkbox [checked] [ref=f4e5233]
+                - generic "11" [ref=f4e5234]
+                - generic "Mars123" [ref=f4e5235]
+                - generic "5000159491587" [ref=f4e5236]
+                - generic "5000159491587" [ref=f4e5237]
+                - generic [ref=f4e5238]: "11.00"
+                - generic [ref=f4e5240]: "1"
+                - button "" [disabled] [ref=f4e5242]
+              - button "47 PASTA PENNE VIT FIB 7310130001239 7310130001239 30.00 1 " [ref=f4e5244] [cursor=pointer]:
+                - checkbox [checked] [ref=f4e5247]
+                - generic "47" [ref=f4e5248]
+                - generic "PASTA PENNE VIT FIB" [ref=f4e5249]
+                - generic "7310130001239" [ref=f4e5250]
+                - generic "7310130001239" [ref=f4e5251]
+                - generic [ref=f4e5252]: "30.00"
+                - generic [ref=f4e5254]: "1"
+                - button "" [disabled] [ref=f4e5256]
+              - button "55 DOMESTOS 4000125069117 20593 24.00 1 " [ref=f4e5258] [cursor=pointer]:
+                - checkbox [checked] [ref=f4e5261]
+                - generic "55" [ref=f4e5262]
+                - generic "DOMESTOS" [ref=f4e5263]
+                - generic "4000125069117" [ref=f4e5264]
+                - generic "20593" [ref=f4e5265]
+                - generic [ref=f4e5266]: "24.00"
+                - generic [ref=f4e5268]: "1"
+                - button "" [disabled] [ref=f4e5270]
+              - button "56 APELSIN/MANGO 7310090591108 12345 12.00 1 " [ref=f4e5272] [cursor=pointer]:
+                - checkbox [checked] [ref=f4e5275]
+                - generic "56" [ref=f4e5276]
+                - generic "APELSIN/MANGO" [ref=f4e5277]
+                - generic "7310090591108" [ref=f4e5278]
+                - generic "12345" [ref=f4e5279]
+                - generic [ref=f4e5280]: "12.00"
+                - generic [ref=f4e5282]: "1"
+                - button "" [disabled] [ref=f4e5284]
+              - button "63 WAForDemo 1234566654646 12121212 52.44 1 " [ref=f4e5286] [cursor=pointer]:
+                - checkbox [checked] [ref=f4e5289]
+                - generic "63" [ref=f4e5290]
+                - generic "WAForDemo" [ref=f4e5291]
+                - generic "1234566654646" [ref=f4e5292]
+                - generic "12121212" [ref=f4e5293]
+                - generic [ref=f4e5294]: "52.44"
+                - generic [ref=f4e5296]: "1"
+                - button "" [disabled] [ref=f4e5298]
+              - button "123 PASTA PENNE VIT FIB_WA 330012037894 19.13 2 " [ref=f4e5300] [cursor=pointer]:
+                - checkbox [checked] [ref=f4e5303]
+                - generic "123" [ref=f4e5304]
+                - generic "PASTA PENNE VIT FIB_WA" [ref=f4e5305]
+                - generic "330012037894" [ref=f4e5306]
+                - generic [ref=f4e5308]: "19.13"
+                - generic [ref=f4e5310]: "2"
+                - button "" [disabled] [ref=f4e5312]
+              - button "124 JUICE MOROT_WA 330012033247 12.50 1 " [ref=f4e5314] [cursor=pointer]:
+                - checkbox [checked] [ref=f4e5317]
+                - generic "124" [ref=f4e5318]
+                - generic "JUICE MOROT_WA" [ref=f4e5319]
+                - generic "330012033247" [ref=f4e5320]
+                - generic [ref=f4e5322]: "12.50"
+                - generic [ref=f4e5324]: "1"
+                - button "" [disabled] [ref=f4e5326]
+              - button "173 Test788478_wa 330012030529 12.65 1 " [ref=f4e5328] [cursor=pointer]:
+                - checkbox [checked] [ref=f4e5331]
+                - generic "173" [ref=f4e5332]
+                - generic "Test788478_wa" [ref=f4e5333]
+                - generic "330012030529" [ref=f4e5334]
+                - generic [ref=f4e5336]: "12.65"
+                - generic [ref=f4e5338]: "1"
+                - button "" [disabled] [ref=f4e5340]
+              - button "175 Test48676489_wa 330012030543 11.50 1 " [ref=f4e5342] [cursor=pointer]:
+                - checkbox [checked] [ref=f4e5345]
+                - generic "175" [ref=f4e5346]
+                - generic "Test48676489_wa" [ref=f4e5347]
+                - generic "330012030543" [ref=f4e5348]
+                - generic [ref=f4e5350]: "11.50"
+                - generic [ref=f4e5352]: "1"
+                - button "" [disabled] [ref=f4e5354]
+              - button "179 Testing wholesale at the same time 330012030598 465131654 50.00 1 " [ref=f4e5356] [cursor=pointer]:
+                - checkbox [checked] [ref=f4e5359]
+                - generic "179" [ref=f4e5360]
+                - generic "Testing wholesale at the same time" [ref=f4e5361]
+                - generic "330012030598" [ref=f4e5362]
+                - generic "465131654" [ref=f4e5363]
+                - generic [ref=f4e5364]: "50.00"
+                - generic [ref=f4e5366]: "1"
+                - button "" [disabled] [ref=f4e5368]
+              - button "182 Testing wholesale at the same time (wholesale) 330012030659 46516554646 31.25 1 " [ref=f4e5370] [cursor=pointer]:
+                - checkbox [checked] [ref=f4e5373]
+                - generic "182" [ref=f4e5374]
+                - generic "Testing wholesale at the same time (wholesale)" [ref=f4e5375]
+                - generic "330012030659" [ref=f4e5376]
+                - generic "46516554646" [ref=f4e5377]
+                - generic [ref=f4e5378]: "31.25"
+                - generic [ref=f4e5380]: "1"
+                - button "" [disabled] [ref=f4e5382]
+              - button "183 Test37867836687_wa 330012030611 13.75 1 " [ref=f4e5384] [cursor=pointer]:
+                - checkbox [checked] [ref=f4e5387]
+                - generic "183" [ref=f4e5388]
+                - generic "Test37867836687_wa" [ref=f4e5389]
+                - generic "330012030611" [ref=f4e5390]
+                - generic [ref=f4e5392]: "13.75"
+                - generic [ref=f4e5394]: "1"
+                - button "" [disabled] [ref=f4e5396]
+              - button "190 Test49789 330012030697 764576445 23.00 1 " [ref=f4e5398] [cursor=pointer]:
+                - checkbox [checked] [ref=f4e5401]
+                - generic "190" [ref=f4e5402]
+                - generic "Test49789" [ref=f4e5403]
+                - generic "330012030697" [ref=f4e5404]
+                - generic "764576445" [ref=f4e5405]
+                - generic [ref=f4e5406]: "23.00"
+                - generic [ref=f4e5408]: "1"
+                - button "" [disabled] [ref=f4e5410]
+              - button "200 Test46784878_wa 330012030796 13.75 1 " [ref=f4e5412] [cursor=pointer]:
+                - checkbox [checked] [ref=f4e5415]
+                - generic "200" [ref=f4e5416]
+                - generic "Test46784878_wa" [ref=f4e5417]
+                - generic "330012030796" [ref=f4e5418]
+                - generic [ref=f4e5420]: "13.75"
+                - generic [ref=f4e5422]: "1"
+                - button "" [disabled] [ref=f4e5424]
+              - button "202 Test4878947_wa 330012030819 12.65 1 " [ref=f4e5426] [cursor=pointer]:
+                - checkbox [checked] [ref=f4e5429]
+                - generic "202" [ref=f4e5430]
+                - generic "Test4878947_wa" [ref=f4e5431]
+                - generic "330012030819" [ref=f4e5432]
+                - generic [ref=f4e5434]: "12.65"
+                - generic [ref=f4e5436]: "1"
+                - button "" [disabled] [ref=f4e5438]
+              - button "239 Coca-Cola 73513513 73513513 15.00 2 " [ref=f4e5440] [cursor=pointer]:
+                - checkbox [checked] [ref=f4e5443]
+                - generic "239" [ref=f4e5444]
+                - generic "Coca-Cola" [ref=f4e5445]
+                - generic "73513513" [ref=f4e5446]
+                - generic "73513513" [ref=f4e5447]
+                - generic [ref=f4e5448]: "15.00"
+                - generic [ref=f4e5450]: "2"
+                - button "" [disabled] [ref=f4e5452]
+        - text:           

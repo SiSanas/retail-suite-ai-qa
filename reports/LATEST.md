@@ -1,4 +1,4 @@
-﻿# Retail Suite nightly QA - 2026-12-15 15:26
+﻿# Retail Suite nightly QA - 2026-12-16 09:54
 
 | Suite | Total | Passed | Failed | Blocked | Skipped | Result |
 |---|---|---|---|---|---|---|
@@ -8,12 +8,14 @@
 ## Failures
 - **REG-ART-07** Advanced search applies a filter entered after Reset: FAIL PRODUCT-BUG - Steps 1-2 passed. Step 3: after Reset Article Name=Banan was ignored and unfiltered assortment listed (3364 rows first row 10087 Recipe Article Test 2); same on retry with fresh page and 5 s wait. Known Reset bug; artifacts/REG-ART-07-step3.png
 
-Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/49560122856
+Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/49756217334
 
 ## History (last 30 runs)
 
 | Date | Suite | Total | Passed | Failed | Blocked | Verdict | Report |
 |---|---|---|---|---|---|---|---|
+| 2026-12-16T09:54:12 | regression | 17 | 16 | 1 | 0 | FAIL | [report](regression-20261216-0953/report.md) |
+| 2026-12-16T09:54:12 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261216-0942/report.md) |
 | 2026-12-15T15:26:55 | regression | 17 | 16 | 1 | 0 | FAIL | [report](regression-20261215-1526/report.md) |
 | 2026-12-15T15:26:55 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261215-1512/report.md) |
 | 2026-12-14T09:14:22 | regression | 17 | 16 | 1 | 0 | FAIL | [report](regression-20261214-0906/report.md) |
@@ -42,5 +44,3 @@ Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/49560122856
 | 2026-12-02T16:23:05 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261202-1611/report.md) |
 | 2026-12-01T09:48:03 | regression | 17 | 16 | 1 | 0 | FAIL | [report](regression-20261201-0940/report.md) |
 | 2026-12-01T09:48:03 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261201-0936/report.md) |
-| 2026-11-30T01:46:51 | regression | 17 | 16 | 1 | 0 | FAIL | [report](regression-20261130-0146/report.md) |
-| 2026-11-30T01:46:51 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261130-0135/report.md) |

@@ -1,40 +1,18 @@
-﻿# Retail Suite nightly QA - 2026-12-17 01:24
+﻿# Retail Suite nightly QA - 2026-12-17 23:33
 
 | Suite | Total | Passed | Failed | Blocked | Skipped | Result |
 |---|---|---|---|---|---|---|
-| smoke | 5 | 0 | 0 | 5 | 0 | **FAIL** |
-| regression | 17 | 0 | 0 | 17 | 0 | **FAIL** |
+| smoke | 5 | 5 | 0 | 0 | 0 | PASS |
+| regression | 17 | 17 | 0 | 0 | 0 | PASS |
 
-## Failures
-- **SMK-ART-01** Search the stable article by ID and open its details: BLOCKED ENVIRONMENT - Base URL returned HTTP 404
-- **SMK-ART-02** Advanced search opens and finds an article by Article Id: BLOCKED ENVIRONMENT - Base URL returned HTTP 404
-- **SMK-ASD-01** Active store data page loads with categories and details: BLOCKED ENVIRONMENT - Base URL returned HTTP 404
-- **SMK-CMP-01** Campaigns list loads and finds the stable campaign: BLOCKED ENVIRONMENT - Base URL returned HTTP 404
-- **SMK-HIE-01** Hierarchies tree loads and search shows the path to a node: BLOCKED ENVIRONMENT - Base URL returned HTTP 404
-- **REG-ART-01** Quick search by name returns partial name matches: BLOCKED ENVIRONMENT - Base URL returned HTTP error; app unreachable
-- **REG-ART-02** Quick search by GTIN returns the article: BLOCKED ENVIRONMENT - App unreachable
-- **REG-ART-03** Quick search with no match shows an empty-state message: BLOCKED ENVIRONMENT - App unreachable
-- **REG-ART-04** Sort the article list by name ascending and descending: BLOCKED ENVIRONMENT - App unreachable
-- **REG-ART-05** Article details modal shows read-only basic and store info: BLOCKED ENVIRONMENT - App unreachable
-- **REG-ART-06** Advanced search filter by Article type = Deposit: BLOCKED ENVIRONMENT - App unreachable
-- **REG-ART-07** Advanced search applies a filter entered after Reset: BLOCKED ENVIRONMENT - App unreachable
-- **REG-ART-08** Advanced search filter Is on campaign = Yes: BLOCKED ENVIRONMENT - App unreachable
-- **REG-ASD-01** Items with content switch shows or hides empty categories: BLOCKED ENVIRONMENT - App unreachable
-- **REG-ASD-02** Current Future and Historical tabs show their content: BLOCKED ENVIRONMENT - App unreachable
-- **REG-CMP-01** Search campaigns by name ID and with no match: BLOCKED ENVIRONMENT - App unreachable
-- **REG-CMP-02** Campaign status filter includes Expired campaigns: BLOCKED ENVIRONMENT - App unreachable
-- **REG-CMP-03** Open campaign details and filter its articles: BLOCKED ENVIRONMENT - App unreachable
-- **REG-CMP-04** Campaign overview tabs load: BLOCKED ENVIRONMENT - App unreachable
-- **REG-HIE-01** Search hierarchies by ID and with no match: BLOCKED ENVIRONMENT - App unreachable
-- **REG-HIE-02** Expand and collapse a hierarchy node: BLOCKED ENVIRONMENT - App unreachable
-- **REG-HIE-03** Open hierarchy details and switch to Detail view: BLOCKED ENVIRONMENT - App unreachable
-
-Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/49940966736
+Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/50171367718
 
 ## History (last 30 runs)
 
 | Date | Suite | Total | Passed | Failed | Blocked | Verdict | Report |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17T23:33:05 | regression | 17 | 17 | 0 | 0 | PASS | [report](regression-20261217-2332/report.md) |
+| 2026-12-17T23:33:05 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261217-2317/report.md) |
 | 2026-12-17T01:24:25 | regression | 17 | 0 | 0 | 17 | FAIL | [report](regression-20261217-0123/report.md) |
 | 2026-12-17T01:24:25 | smoke | 5 | 0 | 0 | 5 | FAIL | [report](smoke-20261217-0123/report.md) |
 | 2026-12-16T09:54:12 | regression | 17 | 16 | 1 | 0 | FAIL | [report](regression-20261216-0953/report.md) |
@@ -63,5 +41,3 @@ Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/49940966736
 | 2026-12-05T02:20:19 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261205-0205/report.md) |
 | 2026-12-03T20:54:40 | regression | 17 | 16 | 1 | 0 | FAIL | [report](regression-20261203-2048/report.md) |
 | 2026-12-03T20:54:40 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261203-2044/report.md) |
-| 2026-12-02T16:23:05 | regression | 17 | 16 | 1 | 0 | FAIL | [report](regression-20261202-1615/report.md) |
-| 2026-12-02T16:23:05 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261202-1611/report.md) |

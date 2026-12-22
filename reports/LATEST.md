@@ -1,16 +1,18 @@
-﻿# Retail Suite nightly QA - 2026-12-20 23:00
+﻿# Retail Suite nightly QA - 2026-12-22 02:03
 
 | Suite | Total | Passed | Failed | Blocked | Skipped | Result |
 |---|---|---|---|---|---|---|
 | smoke | 5 | 5 | 0 | 0 | 0 | PASS |
 | regression | 17 | 17 | 0 | 0 | 0 | PASS |
 
-Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/50684371723
+Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/50939105930
 
 ## History (last 30 runs)
 
 | Date | Suite | Total | Passed | Failed | Blocked | Verdict | Report |
 |---|---|---|---|---|---|---|---|
+| 2026-12-22T02:03:50 | regression | 17 | 17 | 0 | 0 | PASS | [report](regression-20261222-0203/report.md) |
+| 2026-12-22T02:03:50 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261222-0150/report.md) |
 | 2026-12-20T23:00:57 | regression | 17 | 17 | 0 | 0 | PASS | [report](regression-20261220-2300/report.md) |
 | 2026-12-20T23:00:57 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261220-2246/report.md) |
 | 2026-12-19T22:47:49 | regression | 17 | 17 | 0 | 0 | PASS | [report](regression-20261219-2236/report.md) |
@@ -39,5 +41,3 @@ Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/50684371723
 | 2026-12-09T04:49:56 | smoke | 0 | 0 | 0 | 0 | NO-REPORT | - |
 | 2026-12-08T07:22:28 | regression | 17 | 16 | 1 | 0 | FAIL | [report](regression-20261208-0722/report.md) |
 | 2026-12-08T07:22:28 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261208-0712/report.md) |
-| 2026-12-07T01:38:46 | regression | 17 | 16 | 1 | 0 | FAIL | [report](regression-20261207-0138/report.md) |
-| 2026-12-07T01:38:46 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261207-0125/report.md) |

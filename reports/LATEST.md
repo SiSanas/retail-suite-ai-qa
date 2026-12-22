@@ -1,16 +1,21 @@
-﻿# Retail Suite nightly QA - 2026-12-22 02:03
+﻿# Retail Suite nightly QA - 2026-12-23 00:37
 
 | Suite | Total | Passed | Failed | Blocked | Skipped | Result |
 |---|---|---|---|---|---|---|
 | smoke | 5 | 5 | 0 | 0 | 0 | PASS |
-| regression | 17 | 17 | 0 | 0 | 0 | PASS |
+| regression | 17 | 16 | 1 | 0 | 0 | **FAIL** |
 
-Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/50939105930
+## Failures
+- **REG-ART-07** Advanced search applies a filter entered after Reset: FAIL PRODUCT-BUG - Step 1 first attempt returned No articles found (passed on retry after fresh load: only 238). Step 3: Article Name=Banan after Reset ignored on first try (full assortment) and retry still did not return the 8 Banan rows. Known quirk; see artifacts/REG-ART-07-step3.png
+
+Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/51196905078
 
 ## History (last 30 runs)
 
 | Date | Suite | Total | Passed | Failed | Blocked | Verdict | Report |
 |---|---|---|---|---|---|---|---|
+| 2026-12-23T00:37:07 | regression | 17 | 16 | 1 | 0 | FAIL | [report](regression-20261223-0026/report.md) |
+| 2026-12-23T00:37:07 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261223-0022/report.md) |
 | 2026-12-22T02:03:50 | regression | 17 | 17 | 0 | 0 | PASS | [report](regression-20261222-0203/report.md) |
 | 2026-12-22T02:03:50 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261222-0150/report.md) |
 | 2026-12-20T23:00:57 | regression | 17 | 17 | 0 | 0 | PASS | [report](regression-20261220-2300/report.md) |
@@ -39,5 +44,3 @@ Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/50939105930
 | 2026-12-10T08:55:24 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261210-0843/report.md) |
 | 2026-12-09T04:49:56 | regression | 17 | 0 | 0 | 17 | FAIL | [report](regression-20261209-0449/report.md) |
 | 2026-12-09T04:49:56 | smoke | 0 | 0 | 0 | 0 | NO-REPORT | - |
-| 2026-12-08T07:22:28 | regression | 17 | 16 | 1 | 0 | FAIL | [report](regression-20261208-0722/report.md) |
-| 2026-12-08T07:22:28 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261208-0712/report.md) |

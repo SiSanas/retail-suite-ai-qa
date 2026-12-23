@@ -1,19 +1,22 @@
-﻿# Retail Suite nightly QA - 2026-12-23 00:37
+﻿# Retail Suite nightly QA - 2026-12-24 00:37
 
 | Suite | Total | Passed | Failed | Blocked | Skipped | Result |
 |---|---|---|---|---|---|---|
 | smoke | 5 | 5 | 0 | 0 | 0 | PASS |
-| regression | 17 | 16 | 1 | 0 | 0 | **FAIL** |
+| regression | 17 | 15 | 2 | 0 | 0 | **FAIL** |
 
 ## Failures
-- **REG-ART-07** Advanced search applies a filter entered after Reset: FAIL PRODUCT-BUG - Step 1 first attempt returned No articles found (passed on retry after fresh load: only 238). Step 3: Article Name=Banan after Reset ignored on first try (full assortment) and retry still did not return the 8 Banan rows. Known quirk; see artifacts/REG-ART-07-step3.png
+- **REG-ART-07** Advanced search applies a filter entered after Reset: FAIL PRODUCT-BUG - Step 1 first attempt returned No articles found (passed on retry after fresh load: only 238). Step 3: Article Name=Banan after Reset ignored (full unfiltered assortment) on first try and on retry. Known quirk; see artifacts/REG-ART-07-step3.png and REG-ART-07-step3-retry.png
+- **REG-ART-08** Advanced search filter Is on campaign = Yes: FAIL NEEDS-REVIEW - Filter works (limited list with 55/71/259) but 238 Banan is also listed on both attempts. 238 is now on active campaign 2026521 'Test 238' (start 12/23/26) so the stable-data assumption may be outdated. Expected not changed. See artifacts/REG-ART-08-step2.png
 
-Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/51196905078
+Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/51462051474
 
 ## History (last 30 runs)
 
 | Date | Suite | Total | Passed | Failed | Blocked | Verdict | Report |
 |---|---|---|---|---|---|---|---|
+| 2026-12-24T00:37:40 | regression | 17 | 15 | 2 | 0 | FAIL | [report](regression-20261223-2337/report.md) |
+| 2026-12-24T00:37:40 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261223-2323/report.md) |
 | 2026-12-23T00:37:07 | regression | 17 | 16 | 1 | 0 | FAIL | [report](regression-20261223-0026/report.md) |
 | 2026-12-23T00:37:07 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261223-0022/report.md) |
 | 2026-12-22T02:03:50 | regression | 17 | 17 | 0 | 0 | PASS | [report](regression-20261222-0203/report.md) |
@@ -42,5 +45,3 @@ Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/51196905078
 | 2026-12-11T10:32:48 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261211-1017/report.md) |
 | 2026-12-10T08:55:24 | regression | 16 | 15 | 1 | 0 | FAIL | [report](regression-20261210-0847/report.md) |
 | 2026-12-10T08:55:24 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261210-0843/report.md) |
-| 2026-12-09T04:49:56 | regression | 17 | 0 | 0 | 17 | FAIL | [report](regression-20261209-0449/report.md) |
-| 2026-12-09T04:49:56 | smoke | 0 | 0 | 0 | 0 | NO-REPORT | - |

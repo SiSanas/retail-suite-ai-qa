@@ -1,0 +1,18 @@
+id,title,module,priority,status,classification,duration_s,notes
+REG-ART-01,Quick search by name returns partial name matches,Articles,P1,PASS,,35,8 rows all contain banan; 238 Banan listed first
+REG-ART-02,Quick search by GTIN returns the article,Articles,P1,PASS,,15,Single row 238 Banan; Barcode and Primary GTIN match
+REG-ART-03,Quick search with no match shows an empty-state message,Articles,P2,PASS,,10,"No articles found" shown
+REG-ART-04,Sort the article list by name ascending and descending,Articles,P2,PASS,,60,Both orders verified (8 rows); first header click blocked by open menu overlay (known quirk) and needed mouse moved off
+REG-ART-05,Article details modal shows read-only basic and store info,Articles,P2,PASS,,25,Checkboxes disabled; receipt text Banan; modal closed with x
+REG-ART-06,Advanced search filter by Article type = Deposit,Articles,P1,PASS,,40,10 rows incl 301; 301 and 120 both type Deposit
+REG-ART-07,Advanced search applies a filter entered after Reset,Articles,P1,PASS (flaky),,120,"Step 3 first attempt ignored Article Name=Banan after Reset (3298 unfiltered rows; known quirk); retry returned 8 Banan rows. See artifacts/REG-ART-07-step3.png"
+REG-ART-08,Advanced search filter Is on campaign = Yes,Articles,P2,FAIL,NEEDS-REVIEW,80,"Filter works (55/71/259 listed) but 238 Banan is also listed on both attempts. 238 is on active local campaign 2026521 'Test 238' (12/23/26-1/5/27) so the stable-data assumption is likely outdated. Expected not changed. See artifacts/REG-ART-08-step2.png"
+REG-ASD-01,Items with content switch shows or hides empty categories,Articles,P3,PASS,,25,Switch restored to ON
+REG-ASD-02,Current Future and Historical tabs show their content,Articles,P2,PASS,,25,Tab URLs correct; No historic batches / No batch is selected
+REG-CMP-01,Search campaigns by name ID and with no match,Articles,P1,PASS,,25,
+REG-CMP-02,Campaign status filter includes Expired campaigns,Articles,P2,PASS,,40,Filter restored to Active only
+REG-CMP-03,Open campaign details and filter its articles,Articles,P1,PASS,,25,
+REG-CMP-04,Campaign overview tabs load,Articles,P2,PASS,,25,
+REG-HIE-01,Search hierarchies by ID and with no match,Articles,P2,PASS,,15,
+REG-HIE-02,Expand and collapse a hierarchy node,Articles,P3,PASS,,20,
+REG-HIE-03,Open hierarchy details and switch to Detail view,Articles,P2,PASS,,50,Left in List View

@@ -86,3 +86,5 @@
 2026-12-26T00:20:17,regression,17,16,1,0,0,FAIL,reports/regression-20261226-0009/report.md,https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/51861600887
 2026-12-26T23:23:50,smoke,5,4,1,0,0,FAIL,reports/smoke-20261226-2308/report.md,https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/52016031515
 2026-12-26T23:23:50,regression,17,15,2,0,0,FAIL,reports/regression-20261226-2313/report.md,https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/52016031515
+2026-12-27T23:41:09,smoke,5,4,1,0,0,FAIL,reports/smoke-20261227-2329/report.md,https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/52181503661
+2026-12-27T23:41:09,regression,17,15,2,0,0,FAIL,reports/regression-20261227-2340/report.md,https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/52181503661

@@ -1,0 +1,18 @@
+id,title,module,priority,status,classification,duration_s,notes
+REG-ART-01,Quick search by name returns partial name matches,Articles,P1,PASS,,15,8 rows all contain banan; 238 Banan listed first
+REG-ART-02,Quick search by GTIN returns the article,Articles,P1,PASS,,15,Single row 238 Banan; Barcode and Primary GTIN match
+REG-ART-03,Quick search with no match shows an empty-state message,Articles,P2,PASS,,10,"No articles found" shown
+REG-ART-04,Sort the article list by name ascending and descending,Articles,P2,PASS,,45,Both orders verified (8 rows); first header click blocked by open menu (known quirk)
+REG-ART-05,Article details modal shows read-only basic and store info,Articles,P2,PASS,,25,Checkboxes disabled; receipt text Banan; modal closed with x
+REG-ART-06,Advanced search filter by Article type = Deposit,Articles,P1,PASS,,25,10 rows incl 301; 301 and 120 both type Deposit
+REG-ART-07,Advanced search applies a filter entered after Reset,Articles,P1,FAIL,PRODUCT-BUG,90,"Step 3: Article Name=Banan after Reset returned the unfiltered assortment (paged list starting 10087 Recipe Article Test 2) instead of ~8 rows; reproduced on retry. Known quirk. See artifacts/REG-ART-07-step3.png"
+REG-ART-08,Advanced search filter Is on campaign = Yes,Articles,P2,FAIL,NEEDS-REVIEW,45,"Filter works (55/71/259 listed) but 238 Banan is also listed on both attempts. 238 is on active local campaign 'Test 238' (2026521) so the stable-data assumption is likely outdated. Expected not changed. See artifacts/REG-ART-08-step2.png"
+REG-ASD-01,Items with content switch shows or hides empty categories,Articles,P3,PASS,,25,Switch restored to ON
+REG-ASD-02,Current Future and Historical tabs show their content,Articles,P2,FAIL,NEEDS-REVIEW,40,"Step 4: Historical tab has batches and Details shows first batch data (Articles 1 / Campaigns 0) instead of 'No batch is selected' (also after reload). Steps 1-3 pass. Expected not changed. See artifacts/REG-ASD-02-step4.png"
+REG-CMP-01,Search campaigns by name ID and with no match,Articles,P1,PASS,,25,
+REG-CMP-02,Campaign status filter includes Expired campaigns,Articles,P2,PASS,,35,Filter restored to Active only
+REG-CMP-03,Open campaign details and filter its articles,Articles,P1,PASS,,20,
+REG-CMP-04,Campaign overview tabs load,Articles,P2,PASS,,15,Top 5 grids had 4 rows each
+REG-HIE-01,Search hierarchies by ID and with no match,Articles,P2,PASS,,15,
+REG-HIE-02,Expand and collapse a hierarchy node,Articles,P3,PASS,,50,One click failed on a stale element ref (tooling) and was redone
+REG-HIE-03,Open hierarchy details and switch to Detail view,Articles,P2,PASS,,30,Left in List View

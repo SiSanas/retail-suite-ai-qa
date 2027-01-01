@@ -1,0 +1,6 @@
+id,title,module,priority,status,classification,duration_s,notes
+SMK-ART-01,Search the stable article by ID and open its details,Articles,P1,PASS,,150,"Open Articles drop-down overlay blocked Search/row clicks; submitted with Enter and moved mouse off menu; Prices grid took ~10 s to fill"
+SMK-ART-02,Advanced search opens and finds an article by Article Id,Articles,P1,PASS,,70,Modal closed itself after Search
+SMK-ASD-01,Active store data page loads with categories and details,Articles,P2,FAIL,NEEDS-REVIEW,110,"Historical tab: newest batch auto-selected so Details did not say ""No batch is selected""; same after retry"
+SMK-CMP-01,Campaigns list loads and finds the stable campaign,Articles,P1,PASS,,50,
+SMK-HIE-01,Hierarchies tree loads and search shows the path to a node,Articles,P2,PASS,,40,

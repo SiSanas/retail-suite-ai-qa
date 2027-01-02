@@ -1,4 +1,4 @@
-﻿# Retail Suite nightly QA - 2027-01-01 01:00
+﻿# Retail Suite nightly QA - 2027-01-02 01:05
 
 | Suite | Total | Passed | Failed | Blocked | Skipped | Result |
 |---|---|---|---|---|---|---|
@@ -6,16 +6,18 @@
 | regression | 17 | 15 | 2 | 0 | 0 | **FAIL** |
 
 ## Failures
-- **SMK-ASD-01** Active store data page loads with categories and details: FAIL NEEDS-REVIEW - Historical tab: newest batch auto-selected so Details did not say "No batch is selected"; same after retry
-- **REG-ART-08** Advanced search filter Is on campaign = Yes: FAIL NEEDS-REVIEW - Filter works (31 rows; 55/71/259 listed) but 238 Banan is also listed on both attempts. 238 is on active local campaign 'Test 238' (2026521) so stable-data assumption is likely outdated. Expected not changed. See artifacts/REG-ART-08-step2.png
+- **SMK-ASD-01** Active store data page loads with categories and details: FAIL NEEDS-REVIEW - Historical tab: newest batch (12/30/26 QuickExport) is shown in Details instead of "No batch is selected"; same after retry; screenshot artifacts/SMK-ASD-01-step2.png
+- **REG-ART-08** Advanced search filter Is on campaign = Yes: FAIL NEEDS-REVIEW - Filter works (55/71/259 listed) but 238 Banan is also listed on both attempts. 238 is on active local campaign 'Test 238' (2026521) so stable-data assumption is likely outdated. Expected not changed. See artifacts/REG-ART-08-step2.png
 - **REG-ASD-02** Current Future and Historical tabs show their content: FAIL NEEDS-REVIEW - Step 4: Historical tab shows Historic changes grid and Details shows batch data (Campaigns 0 / 1 total) instead of 'No batch is selected' (also on retry). Steps 1-3 pass. Expected not changed. See artifacts/REG-ASD-02-step4.png
 
-Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/53057461760
+Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/53219235173
 
 ## History (last 30 runs)
 
 | Date | Suite | Total | Passed | Failed | Blocked | Verdict | Report |
 |---|---|---|---|---|---|---|---|
+| 2027-01-02T01:05:50 | regression | 17 | 15 | 2 | 0 | FAIL | [report](regression-20270102-0057/report.md) |
+| 2027-01-02T01:05:50 | smoke | 5 | 4 | 1 | 0 | FAIL | [report](smoke-20270102-0053/report.md) |
 | 2027-01-01T01:00:59 | regression | 17 | 15 | 2 | 0 | FAIL | [report](regression-20270101-0052/report.md) |
 | 2027-01-01T01:00:59 | smoke | 5 | 4 | 1 | 0 | FAIL | [report](smoke-20270101-0051/report.md) |
 | 2026-12-31T01:05:27 | regression | 17 | 15 | 2 | 0 | FAIL | [report](regression-20261231-0053/report.md) |
@@ -44,5 +46,3 @@ Run: https://github.com/SiSanas/retail-suite-ai-qa/actions/runs/53057461760
 | 2026-12-19T22:47:49 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261219-2130/report.md) |
 | 2026-12-18T23:26:05 | regression | 17 | 17 | 0 | 0 | PASS | [report](regression-20261218-2316/report.md) |
 | 2026-12-18T23:26:05 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261218-2316/report.md) |
-| 2026-12-17T23:33:05 | regression | 17 | 17 | 0 | 0 | PASS | [report](regression-20261217-2332/report.md) |
-| 2026-12-17T23:33:05 | smoke | 5 | 5 | 0 | 0 | PASS | [report](smoke-20261217-2317/report.md) |
